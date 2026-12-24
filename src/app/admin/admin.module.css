@@ -1,0 +1,32 @@
+.shell{min-height:100dvh;background:#101215;color:#BEC6D1;display:grid;place-items:center;padding:24px;position:relative;font-size:14px}
+.header{position:absolute;top:22px;left:clamp(20px,4vw,56px);right:clamp(20px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wordmark{font-size:30px;color:#F4F7FA;font-weight:800;letter-spacing:-1.8px;line-height:1}.wordmark span{color:#48BCEE}.wordmark small{font-size:12px;letter-spacing:0;font-weight:600;color:#89929F;margin-left:5px}
+.home{color:#BEC6D1;display:flex;gap:7px;align-items:center;font-weight:600;font-size:13px;text-decoration:none}
+.card{width:min(100%,440px);background:#191C21;border-radius:14px;padding:32px;display:flex;flex-direction:column;gap:13px;box-shadow:0 12px 40px #0002}
+.symbol{width:42px;height:42px;background:#48BCEE;color:#101215;border-radius:8px;display:grid;place-items:center;font-size:21px;margin-bottom:5px}
+.card h1{color:#F4F7FA;font-weight:700;font-size:23px;line-height:1.25;letter-spacing:-.5px;margin:0}
+.card p{line-height:1.55;margin:0;font-size:13px;overflow-wrap:anywhere}
+.form{display:flex;flex-direction:column;gap:16px;margin-top:10px}
+.form label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600;color:#F4F7FA}
+.form input{width:100%;border:1px solid #30353D;background:#101215;color:#F4F7FA;border-radius:6px;padding:12px;outline:none;font-size:14px}
+.form input:focus-visible{border-color:#48BCEE;outline:2px solid #48BCEE44;outline-offset:1px}
+.primary,.secondary{border:0;border-radius:6px;min-height:43px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:14px;font-weight:700;cursor:pointer;width:100%;padding:10px 12px}
+.primary{background:#48BCEE;color:#101215}.secondary{background:#22262D;color:#F4F7FA}.primary:disabled,.secondary:disabled{opacity:.65;cursor:wait}
+.primary:focus-visible,.secondary:focus-visible,.home:focus-visible{outline:2px solid #48BCEE;outline-offset:3px}
+.spinner{width:17px;height:17px;display:inline-block;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.error{color:#ffb4b4;background:#392529;padding:10px;border-radius:6px;font-size:13px}.note{color:#A2ABB8;font-size:12px!important}
+.steps{display:flex;flex-direction:column;gap:12px;padding-left:20px;list-style:decimal;line-height:1.55}
+.card code{font-size:12px;color:#8CD9F7;overflow-wrap:anywhere}.status{display:grid;grid-template-columns:1fr auto;gap:12px;background:#22262D;border-radius:7px;padding:14px;font-size:13px}.status strong{color:#8CD9F7}
+@media(max-width:500px){.card{padding:24px}.wordmark{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.spinner{animation-duration:1.8s}}
+.wordmark{display:flex;align-items:center;gap:10px;font-size:26px;letter-spacing:-.9px}
+.wordmark svg{width:32px;height:32px;flex:none}
+.wordmark span{color:#F4F7FA}
+.card{width:min(100%,480px);padding:34px;gap:16px}
+.card h1{font-size:24px;font-weight:650}
+.card p,.card .note{font-size:14px!important}
+.form label{font-size:15px;font-weight:500}
+.form input{font-size:15px;min-height:46px;border-radius:8px}
+.primary,.secondary{min-height:46px;border-radius:8px;font-size:14px;font-weight:600}
+@media(max-width:500px){.card{padding:24px}}

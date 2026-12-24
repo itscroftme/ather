@@ -1,0 +1,37 @@
+{
+  "voteLinks": [
+    {
+      "id": "minecraft-server-list",
+      "siteName": "Minecraft Server List",
+      "url": "https://minecraft-server-list.com/"
+    },
+    {
+      "id": "minecraft-mp",
+      "siteName": "Minecraft Multiplayer",
+      "url": "https://minecraft-mp.com/"
+    },
+    {
+      "id": "topg",
+      "siteName": "TopG",
+      "url": "https://topg.org/minecraft-servers"
+    },
+    {
+      "id": "topminecraftservers",
+      "siteName": "Top Minecraft Servers",
+      "url": "https://topminecraftservers.org/"
+    },
+    {
+      "id": "minecraftservers-org",
+      "siteName": "MinecraftServers.org",
+      "url": "https://minecraftservers.org/"
+    },
+    {
+      "id": "planetminecraft",
+      "siteName": "Planet Minecraft",
+      "url": "https://www.planetminecraft.com/servers/"
+    }
+  ],
+  "rewardDescription": "Support our server by voting on the websites below.",
+  "title": "Vote for us",
+  "configured": true
+}

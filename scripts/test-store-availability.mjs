@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {resolveCatalogCategory} from '../src/lib/tebex/category-lookup.ts';
+const categories=[{id:11,name:'Ranks',slug:'premium-ranks'},{id:12,name:'Crate Keys'}];
+assert.equal((await resolveCatalogCategory(async()=>categories,'premium-ranks')).kind,'found');
+assert.equal((await resolveCatalogCategory(async()=>categories,'11')).kind,'found');
+assert.equal((await resolveCatalogCategory(async()=>categories,'crate-keys')).kind,'found');
+assert.equal((await resolveCatalogCategory(async()=>categories,'unknown')).kind,'missing');
+assert.equal((await resolveCatalogCategory(async()=>[],'ranks')).kind,'missing');
+assert.equal((await resolveCatalogCategory(async()=>{throw Object.assign(new Error('DNS failed'),{code:'ENOTFOUND'});},'ranks')).kind,'unavailable');
+assert.equal((await resolveCatalogCategory(async()=>undefined,'ranks')).kind,'unavailable');
+assert.equal((await resolveCatalogCategory(async()=>[null],'ranks')).kind,'unavailable');
+console.log('PASS: category IDs, explicit and fallback slugs, verified missing results, DNS and malformed responses.');

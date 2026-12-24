@@ -1,0 +1,45 @@
+{
+  "title": "Staff Team",
+  "description": "Meet the team behind our Minecraft community. Demo staff shown for preview.",
+  "groups": [
+    {
+      "title": "Owners",
+      "role": "Owner",
+      "color": "#C62828",
+      "members": [
+        "DemoOwner"
+      ],
+      "id": "staff-1"
+    },
+    {
+      "title": "Admins",
+      "role": "Admin",
+      "color": "#8756C4",
+      "members": [
+        "DemoAdmin",
+        "DemoAdmin2"
+      ],
+      "id": "staff-2"
+    },
+    {
+      "title": "Moderators",
+      "role": "Moderator",
+      "color": "#007FAE",
+      "members": [
+        "DemoMod",
+        "DemoMod2"
+      ],
+      "id": "staff-3"
+    },
+    {
+      "title": "Helpers",
+      "role": "Helper",
+      "color": "#237A52",
+      "members": [
+        "DemoHelper",
+        "DemoHelper2"
+      ],
+      "id": "staff-4"
+    }
+  ]
+}

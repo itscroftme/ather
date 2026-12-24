@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "primary": "#48BCEE",
+    "primaryDepth": "#218CBF",
+    "background": "#101215",
+    "surface": "#191C21",
+    "productCard": "#22262D",
+    "border": "#30353D",
+    "heading": "#F4F7FA",
+    "text": "#BEC6D1",
+    "muted": "#89929F"
+  }
+}

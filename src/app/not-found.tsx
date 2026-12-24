@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound() { return <main className="min-h-[75vh] grid place-items-center ather-container py-12"><div className="text-center max-w-md"><h1 className="text-5xl font-extrabold">404</h1><h2 className="text-xl mt-3">Page not found</h2><p className="text-text-muted mt-3 mb-6">This page is unavailable or may have moved.</p><Link href="/store" className="ather-button ather-button-primary inline-flex px-6 py-3">Back to store</Link></div></main>; }

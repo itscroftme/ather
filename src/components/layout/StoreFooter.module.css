@@ -1,0 +1,31 @@
+.footer {
+    flex-shrink: 0;
+    padding: 16px 0 30px;
+}
+
+.inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.legal {
+    color: var(--ather-text);
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.legal p {
+    margin: 0;
+}
+
+.legal p + p {
+    margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+    .legal { font-size: 14px; }
+}

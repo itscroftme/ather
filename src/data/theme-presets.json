@@ -1,0 +1,128 @@
+{
+  "arctic": {
+    "name": "Arctic",
+    "colors": {
+      "primary": "#48BCEE",
+      "primaryDepth": "#218CBF",
+      "background": "#101215",
+      "surface": "#191C21",
+      "productCard": "#22262D",
+      "border": "#30353D",
+      "heading": "#F4F7FA",
+      "text": "#BEC6D1",
+      "muted": "#89929F"
+    }
+  },
+  "amber": {
+    "name": "Amber",
+    "colors": {
+      "primary": "#F5A93D",
+      "primaryDepth": "#C47A20",
+      "background": "#151310",
+      "surface": "#1E1B17",
+      "productCard": "#27231E",
+      "border": "#39332A",
+      "heading": "#FAF6EF",
+      "text": "#C4BBAF",
+      "muted": "#A59B8E"
+    }
+  },
+  "ember": {
+    "name": "Ember",
+    "colors": {
+      "primary": "#F16B45",
+      "primaryDepth": "#AC3526",
+      "background": "#1D1413",
+      "surface": "#2C1D1A",
+      "productCard": "#382521",
+      "border": "#51362E",
+      "heading": "#FFECE3",
+      "text": "#D7BEB6",
+      "muted": "#B49B94"
+    }
+  },
+  "jade": {
+    "name": "Jade",
+    "colors": {
+      "primary": "#48C68B",
+      "primaryDepth": "#25875A",
+      "background": "#101C17",
+      "surface": "#1C2B23",
+      "productCard": "#26382D",
+      "border": "#384D40",
+      "heading": "#E6F8EE",
+      "text": "#BDD4C7",
+      "muted": "#91A99A"
+    }
+  },
+  "eclipse": {
+    "name": "Eclipse",
+    "colors": {
+      "primary": "#A78BFA",
+      "primaryDepth": "#7952C7",
+      "background": "#14111F",
+      "surface": "#211B30",
+      "productCard": "#2B243D",
+      "border": "#443956",
+      "heading": "#F2ECFF",
+      "text": "#CDC4DF",
+      "muted": "#A299B8"
+    }
+  },
+  "crimson": {
+    "name": "Crimson",
+    "colors": {
+      "primary": "#E84961",
+      "primaryDepth": "#AC2943",
+      "background": "#1A1115",
+      "surface": "#2A1B22",
+      "productCard": "#38242B",
+      "border": "#51313C",
+      "heading": "#FFEAF0",
+      "text": "#DEC1CB",
+      "muted": "#B29AA3"
+    }
+  },
+  "quartz": {
+    "name": "Quartz",
+    "colors": {
+      "primary": "#46566D",
+      "primaryDepth": "#334155",
+      "background": "#F1F5F9",
+      "surface": "#FFFFFF",
+      "productCard": "#E4E9F0",
+      "border": "#CED7E1",
+      "heading": "#172033",
+      "text": "#475569",
+      "muted": "#65758A"
+    }
+  },
+  "obsidian": {
+    "name": "Obsidian",
+    "colors": {
+      "primary": "#D4D4D8",
+      "primaryDepth": "#71717A",
+      "background": "#101012",
+      "surface": "#202024",
+      "productCard": "#29292E",
+      "border": "#3B3B41",
+      "heading": "#FAFAFA",
+      "text": "#D1D1D7",
+      "muted": "#9C9CA5"
+    }
+  },
+  "aurora": {
+    "name": "Aurora",
+    "colors": {
+      "primary": "#2DD4BF",
+      "primaryDepth": "#0F948A",
+      "background": "#0D1B20",
+      "surface": "#172B31",
+      "productCard": "#203840",
+      "border": "#34515A",
+      "heading": "#E6FFFC",
+      "text": "#B6D5D3",
+      "muted": "#8CA9AC"
+    }
+  }
+}

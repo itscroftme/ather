@@ -1,0 +1,1470 @@
+@import "tailwindcss";
+@source "../generated/installed-addons";
+
+@theme inline {
+  --color-brand: var(--ather-primary);
+  --color-brand-dark: var(--ather-depth);
+  --color-pageBg: var(--ather-bg);
+  --color-cardBg: var(--ather-surface);
+  --color-text-heading: var(--ather-heading);
+  --color-text-body: var(--ather-text);
+  --color-text-muted: var(--ather-muted);
+  --color-border: var(--ather-border);
+  --color-surface: var(--ather-card);
+  --font-sans: var(--font-montserrat), system-ui, sans-serif;
+}
+
+body { font-family: var(--font-montserrat), system-ui, sans-serif; }
+.font-display, h1, h2, h3, h4, h5, h6 { font-family: var(--font-montserrat), system-ui, sans-serif; }
+:where(button, input, select, textarea) { font-family: inherit; }
+h1 button, h2 button, h3 button, h4 button, h5 button, h6 button { font-family: inherit; }
+
+body {
+  background-color: var(--color-pageBg);
+  color: var(--color-text-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, h5, h6
+ { color: var(--color-text-heading);
+   font-weight: 700; }
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand);
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-dark);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-brand) transparent;
+}
+.store-description {
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.store-description h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.store-description h2 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.store-description h3 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.store-description p {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.store-description strong {
+  font-weight: 700;
+}
+
+.store-description a {
+  display: inline-block;
+}
+
+.store-description img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .store-description {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .store-description h1 {
+    font-size: 1.6rem;
+  }
+
+  .store-description h2 {
+    font-size: 1.45rem;
+  }
+
+  .store-description h3 {
+    font-size: 1.2rem;
+  }
+
+  .store-description p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+}
+.product-description {
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.product-description p {
+  margin-bottom: 0.85rem;
+}
+
+.product-description h1 {
+  font-size: 1.35rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.product-description h2 {
+  font-size: 1.15rem;
+  line-height: 1.35;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-description h3 {
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.product-description ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.product-description ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.product-description li {
+  margin-bottom: 0.25rem;
+}
+
+.product-description strong {
+  font-weight: 700;
+}
+
+.product-description a {
+  color: var(--ather-primary);
+}
+
+.product-description a:hover {
+  text-decoration: underline;
+}
+
+.product-description img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.375rem;
+}
+
+@media (max-width: 640px) {
+  .product-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .product-description h1 {
+    font-size: 1.2rem;
+  }
+
+  .product-description h2 {
+    font-size: 1.05rem;
+  }
+
+  .product-description h3 {
+    font-size: 0.95rem;
+  }
+}
+
+:root {
+  --color-brand: var(--ather-primary); --color-brand-dark: var(--ather-depth);
+  --color-pageBg: var(--ather-bg); --color-cardBg: var(--ather-surface);
+  --color-text-heading: var(--ather-heading); --color-text-body: var(--ather-text);
+  --color-text-muted: var(--ather-muted); --color-border: var(--ather-border);
+  --color-surface: var(--ather-card);
+}
+.ather-container { width: 100%; max-width: var(--ather-container); margin-inline: auto; padding-inline: clamp(16px, 3vw, 48px); }
+.ather-header { min-height: var(--ather-header); }
+.ather-hero { min-height: var(--ather-hero); }
+.ather-grid { display: grid; grid-template-columns: repeat(var(--ather-cols-mobile), minmax(0, 1fr)); gap: clamp(12px, 2vw, var(--ather-gap)); }
+@media (max-width: 359px) { .ather-grid { grid-template-columns: 1fr; } }
+@media (min-width: 640px) { .ather-grid { grid-template-columns: repeat(var(--ather-cols-tablet), minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .ather-grid { grid-template-columns: repeat(var(--ather-cols-desktop), minmax(0, 1fr)); } }
+@media (min-width: 1536px) { .ather-grid { grid-template-columns: repeat(var(--ather-cols-wide), minmax(0, 1fr)); } }
+.ather-button { border-radius: var(--ather-button-radius); position: relative; font-weight: 800; cursor: pointer; }
+.ather-button-primary { font-family: var(--font-montserrat), system-ui, sans-serif; font-weight: 700; background: var(--ather-primary); color: white; box-shadow: 0 var(--ather-button-depth) 0 var(--ather-depth); }
+.ather-button-secondary { background: var(--ather-surface); color: var(--ather-heading); border: 1px solid var(--ather-border); box-shadow: 0 var(--ather-button-depth) 0 var(--ather-border); }
+.ather-button-primary:not(:disabled):active, .ather-button-secondary:not(:disabled):active { transform: translateY(var(--ather-button-depth)); box-shadow: 0 0 0 transparent; }
+.ather-button:disabled { cursor: not-allowed; opacity: .6; }
+.ather-button:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--ather-primary); outline-offset: 4px; }
+.ather-panel { background: var(--ather-surface); border: var(--ather-card-border-width, 2px) solid var(--ather-border); border-radius: var(--ather-card-radius); box-shadow: 0 var(--ather-card-depth) 0 var(--ather-border); }
+body:has(dialog[open]) { overflow: hidden; }
+.ather-dialog { position:fixed; inset:0; margin:auto; width:calc(100% - 32px); max-height:calc(100dvh - 36px); padding:0; border:var(--ather-card-border-width, 2px) solid var(--ather-border); border-radius:20px; background:var(--ather-surface); color:var(--ather-text); box-shadow:0 18px 70px #00000070; overflow:auto; overscroll-behavior:contain; }
+.ather-dialog::backdrop { background:#000000b3; }
+.ather-dialog[open] { animation:ather-dialog-enter .18s ease-out; }
+.ather-drawer { inset:0 0 0 auto; margin:0 0 0 auto; height:100dvh; max-height:100dvh; width:min(100%,480px); max-width:480px; border-radius:20px 0 0 20px; overflow:hidden; }
+.ather-drawer[open] { animation:ather-drawer-enter .2s ease-out; }
+.ather-cart-summary { max-height:52dvh; flex-shrink:0; padding-bottom:max(20px,env(safe-area-inset-bottom)); }
+@keyframes ather-dialog-enter { from {opacity:0;transform:translateY(8px) scale(.99)} to {opacity:1;transform:none} }
+@keyframes ather-drawer-enter { from {transform:translateX(100%)} to {transform:none} }
+.ather-icon-button { display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:10px; color:var(--ather-heading); cursor:pointer; flex-shrink:0; }
+.ather-icon-button:hover:not(:disabled) { background:var(--ather-card); }
+.ather-icon-button:disabled { opacity:.4;cursor:not-allowed; }
+.ather-field { min-height:48px; border:1px solid var(--ather-border); background:var(--ather-bg); border-radius:12px; padding:12px 14px; color:var(--ather-heading); }
+.ather-field:focus { outline:2px solid var(--ather-primary); outline-offset:2px; }
+.ather-field::placeholder { color:var(--ather-muted); }
+.ather-edition,.ather-code-tile { display:flex; align-items:center; justify-content:center; gap:8px; border:1px solid var(--ather-border); border-radius:12px; background:var(--ather-bg); padding:12px 8px; font-size:13px; font-weight:800; cursor:pointer; }
+.ather-edition.is-selected { color:var(--ather-primary); border-color:var(--ather-primary); background:var(--ather-card); box-shadow:0 2px 0 var(--ather-primary); }
+.ather-code-tile { flex-direction:column; gap:5px; min-height:66px; font-size:12px; }
+
+.ather-artwork { cursor:pointer; }
+.ather-category-scroll { overflow-x:auto; scrollbar-width:thin; padding:12px 2px 9px; }
+.ather-category-scroll a { flex-shrink:0; }
+.ather-toast { background:var(--ather-surface); border:1px solid var(--ather-border); border-radius:14px; box-shadow:0 5px 18px #00000040; }
+@media(max-width:639px) { .ather-drawer { border-radius:0; } .ather-dialog:not(.ather-drawer) { max-height:calc(100dvh - 24px); width:calc(100% - 24px); } }
+@media(prefers-reduced-motion:reduce) { .ather-dialog[open],.ather-drawer[open] {animation:none} }
+.ather-dialog .ather-toast { max-width: min(100%,400px); margin-inline:auto; }
+.ather-code-tile:disabled,.ather-edition:disabled { opacity:.5;cursor:not-allowed; }
+.ather-header-wrap { padding-block: 18px 10px; background: var(--ather-bg); }
+.ather-header-shell { padding-inline: clamp(12px, 2vw, 24px); overflow: visible; }
+.ather-main-nav { background: var(--ather-bg); border: var(--ather-card-border-width) solid var(--ather-border); border-radius: 13px; padding: 5px 5px 8px; flex-shrink: 0; }
+.ather-nav-link { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; min-height: 40px; padding: 8px 15px; border-radius: 9px; font-size: 14px; font-weight: 800; color: var(--ather-text); }
+.ather-nav-link.is-current { color: white; background: var(--ather-primary); box-shadow: 0 3px 0 var(--ather-depth); }
+.ather-nav-link.is-current:active { transform: translateY(3px); box-shadow: none; }
+.ather-button-secondary { border-width: var(--ather-card-border-width); }
+.ather-classic-hero { background: var(--ather-bg); }
+.ather-hero-fade { background: linear-gradient(to bottom, var(--ather-bg) 0%, transparent 20%, transparent 62%, var(--ather-bg) 100%); }
+.ather-classic-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr); grid-template-areas: 'play logo discord'; align-items: center; gap: clamp(16px, 3vw, 60px); padding-block: 28px 48px; }
+.ather-hero-logo-slot { grid-area: logo; display: flex; align-items: center; justify-content: center; min-width: 0; }
+.ather-hero-logo-slot > a { min-width: 0; max-width: 100%; }
+.ather-hero-logo { width: min(var(--ather-hero-logo),100%); max-height: calc(var(--ather-hero) - 50px); height: auto; object-fit: contain; }
+.ather-hero-action { display: flex; align-items: center; gap: clamp(10px,1.3vw,18px); min-width: 0; text-decoration: none; cursor: pointer; color: var(--ather-heading); }
+.ather-hero-play { grid-area: play; justify-self: end; text-align: left; }
+.ather-hero-discord { grid-area: discord; justify-self: start; text-align: right; }
+.ather-hero-round { display: grid; place-items: center; position: relative; flex-shrink: 0; width: clamp(48px,5vw,68px); height: clamp(48px,5vw,68px); border-radius: 50%; background: var(--ather-primary); color: white; box-shadow: 0 var(--ather-button-depth) 0 var(--ather-depth); font-size: clamp(20px,2.4vw,30px); }
+.ather-hero-action-copy { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.ather-hero-action-title { font-family: var(--font-montserrat), system-ui, sans-serif; font-size: clamp(14px,1.45vw,23px); font-weight: 800; line-height: 1.3; }
+.ather-hero-action-detail { display: flex; gap: 6px; align-items: center; font-size: clamp(11px,1.15vw,15px); font-weight: 700; color: var(--ather-text); overflow-wrap: anywhere; }
+.ather-hero-discord .ather-hero-action-detail { justify-content: flex-end; }
+.ather-category-scroll { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; padding: 12px 3px 9px; overflow: visible; }
+.ather-category-button { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 49px; padding: 12px 24px; border: var(--ather-card-border-width) solid var(--ather-border); border-radius: var(--ather-button-radius); background: var(--ather-surface); color: var(--ather-heading); box-shadow: 0 var(--ather-card-depth) 0 var(--ather-border); font-family: var(--font-montserrat), system-ui, sans-serif; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.ather-category-button.is-current { border-color: var(--ather-primary); color: white; background: var(--ather-primary); box-shadow: 0 var(--ather-card-depth) 0 var(--ather-depth); }
+.ather-category-button:active { transform: translateY(var(--ather-card-depth)); box-shadow: none; }
+.ather-view-all { margin-bottom: var(--ather-button-depth); }
+@media(max-width: 767px) {
+  .ather-classic-grid { grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-areas: 'logo logo' 'play discord'; gap: 18px 12px; padding-block: 22px 42px; }
+  .ather-hero-logo { width: min(var(--ather-hero-logo),76vw,320px); max-height: 200px; }
+  .ather-hero-play { justify-self: center; }
+  .ather-hero-discord { justify-self: center; }
+  .ather-hero-round { width: 44px; height: 44px; font-size: 19px; }
+  .ather-category-scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-inline: 5px; }
+  .ather-category-scroll::-webkit-scrollbar { display: none; }
+  .ather-category-button { padding-inline: 16px; min-height: 43px; font-size: 11px; }
+}
+@media(max-width: 380px) { .ather-hero-action { gap: 7px; } .ather-hero-round { width: 35px; height: 35px; font-size: 16px; } .ather-hero-action-title { font-size: 12px; } }
+* { scrollbar-color: var(--ather-border) transparent; }
+::-webkit-scrollbar-thumb, ::-webkit-scrollbar-thumb:hover { background: var(--ather-border); }
+.ather-header-logo { display:block; width:clamp(90px,10vw,148px); height:clamp(48px,5vw,66px); object-fit:contain; }
+.ather-hero-fade { background: linear-gradient(to bottom, var(--ather-bg) 0%, transparent 18%, transparent 55%, var(--ather-bg) 100%); }
+.ather-classic-grid { padding-bottom:28px; }
+.ather-category-button { gap:9px; }
+.ather-category-icon { display:block; width:24px; height:24px; flex-shrink:0; object-fit:contain; }
+.ather-category-heading { font-family:var(--font-montserrat),system-ui,sans-serif; font-size:clamp(24px,2.1vw,32px); font-weight:800; line-height:1.35; }
+.ather-category-description { font-family:var(--font-montserrat),system-ui,sans-serif; font-size:clamp(15px,1.15vw,18px); font-weight:500; line-height:1.6; color:var(--ather-text); margin-top:8px; white-space:pre-line; overflow-wrap:anywhere; }
+.ather-announcement { position:relative; display:flex; flex-wrap:wrap; align-items:center; gap:clamp(16px,2.3vw,28px); margin:0 0 18px; padding:clamp(20px,2.5vw,32px); }
+.ather-announcement-copy { flex:1 1 240px; min-width:0; }
+.ather-announcement-copy h2 { font-size:clamp(19px,2vw,30px); font-weight:800; line-height:1.35; overflow-wrap:anywhere; }
+.ather-announcement-copy p { font-family:var(--font-montserrat),system-ui,sans-serif; font-size:clamp(14px,1.15vw,17px); font-weight:500; line-height:1.55; margin-top:6px; overflow-wrap:anywhere; }
+.ather-announcement-sale { background:var(--ather-primary); border-color:var(--ather-primary); color:#fff; box-shadow:0 var(--ather-card-depth) 0 var(--ather-depth); }
+.ather-announcement-sale h2,.ather-announcement-sale p { color:#fff; }
+.ather-announcement-sale p { opacity:.9; }
+.ather-countdown { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; max-width:100%; }
+.ather-countdown-unit { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:10px 8px; min-width:55px; border-radius:9px; background:var(--ather-surface); color:var(--ather-heading); }
+.ather-countdown-unit span { font-family:var(--font-montserrat),system-ui,sans-serif; font-weight:800; font-size:clamp(17px,1.7vw,24px); font-variant-numeric:tabular-nums; }
+.ather-countdown-unit small { color:var(--ather-muted); font-size:12px; font-weight:700; }
+.ather-avatar { border-radius:9px !important; background:transparent !important; border:0 !important; box-shadow:none !important; image-rendering:pixelated; }
+.ather-edition { flex-direction:column; gap:8px; padding:13px 6px; min-height:92px; color:var(--ather-heading); background:var(--ather-surface); border:var(--ather-card-border-width) solid var(--ather-border); box-shadow:0 var(--ather-card-depth) 0 var(--ather-border); font-family:var(--font-montserrat),system-ui,sans-serif; font-size:clamp(10px,2.5vw,12px); font-weight:700; }
+.ather-edition.is-selected { color:#fff; background:var(--ather-primary); border-color:var(--ather-primary); box-shadow:0 var(--ather-card-depth) 0 var(--ather-depth); }
+.ather-edition:active:not(:disabled) { transform:translateY(var(--ather-card-depth)); box-shadow:none; }
+@media(max-width:767px) { .ather-classic-grid { padding-bottom:23px; } .ather-announcement { gap:14px; } }
+@media(max-width:380px) { .ather-header-logo { width:78px; } .ather-countdown-unit { min-width:0; padding:8px 5px; } }
+.ather-toast-stack {
+  position: fixed;
+  top: max(20px, env(safe-area-inset-top));
+  right: max(20px, env(safe-area-inset-right));
+  width: min(340px, calc(100% - 40px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 9999;
+  pointer-events: none;
+}
+.ather-toast {
+  --toast-face: #006b9b;
+  --toast-depth: #004b70;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  padding: 11px 12px 11px 15px;
+  background: var(--toast-face);
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 0 var(--toast-depth);
+  color: #fff;
+  pointer-events: auto;
+  animation: ather-toast-enter .18s ease-out;
+}
+.ather-toast-success { --toast-face: #18794e; --toast-depth: #105c3a; }
+.ather-toast-error { --toast-face: #b42335; --toast-depth: #821725; }
+.ather-toast-warning { --toast-face: #8b5a0a; --toast-depth: #664007; }
+.ather-toast-symbol { width: 19px; height: 19px; flex-shrink: 0; }
+.ather-toast-message { flex: 1; min-width: 0; overflow-wrap: anywhere; color: inherit; font-family: var(--font-montserrat), system-ui, sans-serif; font-size: 14px; font-weight: 800; line-height: 1.45; }
+.ather-toast-close { display: grid; place-items: center; width: 30px; height: 30px; flex-shrink: 0; color: inherit; border-radius: 7px; cursor: pointer; }
+.ather-toast-close svg { width: 12px; height: 12px; }
+.ather-toast-close:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.ather-dialog .ather-toast { max-width: none; margin-inline: 0; }
+@keyframes ather-toast-enter { from { opacity: 0; transform: translateX(12px); } to { opacity: 1; transform: none; } }
+
+.ather-cart-list { display: flex; flex-direction: column; gap: 13px; padding: 16px 18px 22px; }
+.ather-cart-list > .ather-cart-item { flex-shrink: 0; }
+.ather-cart-item { display: grid; grid-template-columns: 54px minmax(0,1fr) auto; gap: 12px; align-items: center; padding: 12px; }
+.ather-cart-item-art { width: 54px; height: 64px; object-fit: contain; background: transparent; }
+.ather-cart-item-main { min-width: 0; }
+.ather-cart-item-name { font-family: var(--font-montserrat), system-ui, sans-serif; font-size: 15px; line-height: 1.35; font-weight: 800; color: var(--ather-heading); overflow-wrap: anywhere; }
+.ather-cart-quantity { display: flex; align-items: center; gap: 4px; margin-top: 5px; color: var(--ather-heading); font-size: 14px; font-weight: 800; }
+.ather-cart-quantity span { min-width: 22px; text-align: center; }
+.ather-cart-quantity button, .ather-cart-remove { width: 32px; height: 32px; display: grid; place-items: center; color: var(--ather-text); cursor: pointer; border-radius: 7px; flex-shrink: 0; }
+.ather-cart-quantity button svg, .ather-cart-remove svg { width: 12px; height: 12px; }
+.ather-cart-quantity button:disabled, .ather-cart-remove:disabled { opacity: .35; cursor: not-allowed; }
+.ather-cart-item-side { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; gap: 4px; }
+.ather-cart-item-price { color: var(--ather-primary); font-family: var(--font-montserrat), system-ui, sans-serif; font-weight: 700; font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ather-cart-remove { color: var(--ather-muted); }
+.ather-cart-code-actions { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; padding-bottom: var(--ather-button-depth); }
+.ather-cart-code-actions .ather-code-tile { display: flex; flex-direction: row; gap: 6px; min-height: 42px; min-width: 0; padding: 8px 5px; border: 0; border-radius: 9px; background: var(--ather-primary); color: #fff; font-family: var(--font-montserrat), system-ui, sans-serif; font-size: 12px; font-weight: 800; box-shadow: 0 var(--ather-button-depth) 0 var(--ather-depth); }
+.ather-code-tile > svg { width: 13px; height: 13px; flex-shrink: 0; }
+.ather-code-label { display: flex; flex-direction: column; align-items: center; line-height: 1.2; overflow-wrap: anywhere; }
+.ather-code-label small { font-size: 10px; font-weight: 700; color: #fff; margin-top: 2px; }
+.ather-cart-code-actions .ather-code-tile:active:not(:disabled) { transform: translateY(var(--ather-button-depth)); box-shadow: none; }
+.ather-cart-drawer .ather-cart-summary { padding-top: 16px; }
+@media (max-width: 480px) {
+  .ather-toast-stack { top: max(12px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right)); width: min(340px, calc(100% - 24px)); }
+  .ather-cart-list { padding-inline: 12px; }
+  .ather-cart-item { grid-template-columns: 44px minmax(0,1fr) auto; gap: 8px; padding: 10px; }
+  .ather-cart-item-art { width: 44px; height: 54px; }
+  .ather-cart-item-price { font-size: 12px; }
+  .ather-cart-code-actions .ather-code-tile { font-size: 11px; gap: 4px; }
+}
+@media (max-width: 360px) {
+  .ather-cart-code-actions .ather-code-tile { flex-direction: column; min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) { .ather-toast { animation: none; } }
+.ather-edition { flex-direction: row; min-height: 44px; padding: 11px 8px; font-size: clamp(10px, 2.8vw, 13px); }
+
+@media (min-width:1280px) and (max-width:1535px) { .ather-nav-link { padding-inline: 12px; } }
+
+:root { color-scheme: dark; }
+body { font-size: 15px; }
+.ather-button { font-family: var(--font-montserrat), system-ui, sans-serif; font-weight: 650; transition: background .16s ease, color .16s ease, border-color .16s ease; }
+.ather-button-primary { color: var(--ather-bg); background: var(--ather-primary); box-shadow: none; }
+.ather-button-primary:hover:not(:disabled) { background: var(--ather-depth); }
+.ather-button-secondary { background: var(--ather-card); box-shadow: none; }
+.ather-button-secondary:hover:not(:disabled) { border-color: var(--ather-primary); }
+.ather-panel { box-shadow: none; }
+.ather-dialog { border-radius: 12px; }
+.ather-drawer { border-radius: 12px 0 0 12px; }
+.ather-field, .ather-edition, .ather-code-tile { border-radius: 6px; }
+.ather-edition.is-selected, .ather-cart-code-actions .ather-code-tile, .ather-code-label small { color: var(--ather-bg); box-shadow: none; }
+.ather-masthead { position: relative; isolation: isolate; background: linear-gradient(180deg,var(--ather-card),var(--ather-bg)); }
+.ather-masthead-image { position: absolute; inset: 0; height: 100%; width: 100%; object-fit: cover; z-index: -2; }
+.ather-header-wrap { background: transparent; padding-block: 24px 0; }
+.ather-header-shell { background: var(--ather-surface); }
+.ather-main-nav { border: 0; background: transparent; padding: 0; gap: 5px; }
+.ather-nav-link { font-family: var(--font-montserrat),system-ui,sans-serif; font-weight: 600; border-radius: 5px; padding-inline: 13px; }
+.ather-nav-link.is-current { color: var(--ather-primary); background: var(--ather-card); box-shadow: none; }
+.ather-nav-link:hover { color: var(--ather-primary); }
+.ather-nav-link.is-current:active { transform: none; }
+.ather-hero { min-height: 0; }
+.ather-hero-grid { display:grid; grid-template-columns: 1fr minmax(0,1.2fr) 1fr; grid-template-areas:'play logo discord'; align-items: end; gap: 24px; padding-block: 42px 45px; min-height: 280px; }
+.ather-hero-brand { grid-area: logo; align-self: center; display:flex; flex-direction: column; align-items:center; text-align:center; gap:8px; color:var(--ather-heading); }
+.ather-hero-brand img { width: min(100%,320px); max-height: 200px; object-fit: contain; }
+.ather-wordmark { font-family:var(--font-montserrat),system-ui,sans-serif; font-size:clamp(48px,7vw,86px); font-weight:800; letter-spacing:-.065em; line-height:1.05; }
+.ather-hero-brand small { color: var(--ather-primary); font-weight: 700; letter-spacing: .22em; font-size: 11px; }
+.ather-hero-action { display:flex; align-items:center; gap:12px; text-align:left; }
+.ather-hero-action strong { display:block; font:700 19px/1.3 var(--font-montserrat),system-ui,sans-serif; }
+.ather-hero-action small { display:flex; align-items:center; flex-wrap:wrap; gap:5px; color:var(--ather-text); font-size:12px; margin-top:4px; overflow-wrap:anywhere; }
+.ather-hero-round { width:48px; height:48px; background:var(--ather-primary); color:var(--ather-bg); box-shadow:none; font-size:20px; }
+.ather-hero-play { justify-self:start; }
+.ather-hero-discord { justify-self:end; }
+.ather-announcement { width:100%; margin:0; border:0; border-radius:0; padding:9px max(16px,calc((100% - 1224px)/2)); gap:12px; text-align:center; }
+.ather-announcement-sale, .ather-announcement-sale h2, .ather-announcement-sale p { color:var(--ather-bg); box-shadow:none; }
+.ather-announcement-copy h2 { font:700 14px/1.4 var(--font-montserrat),system-ui,sans-serif; }
+.ather-announcement-copy p { font-size:12px; margin-top:2px; }
+.ather-countdown-unit { background:var(--ather-bg); color:var(--ather-heading); min-width:44px; padding:5px; }
+.ather-countdown-unit span, .ather-countdown-unit small { color:var(--ather-heading); }
+.ather-commerce { display:grid; grid-template-columns: 250px minmax(0,1fr); gap:22px; align-items:start; padding-block: 4px 52px; }
+.ather-sidebar, .ather-main { display:flex; flex-direction:column; gap:16px; min-width:0; }
+.ather-account { display:flex; align-items:center; gap:12px; padding:14px; width:100%; min-width:0; border-radius:8px; background:var(--ather-primary); color:var(--ather-bg); cursor:pointer; }
+.ather-account small { display:block; font-size:11px; margin-top:3px; }
+.ather-account-avatar { width:40px; height:40px; flex:none; display:grid; place-items:center; border-radius:5px; background:#0002; }
+.ather-category-nav { padding:8px; }
+.ather-category-scroll { display:flex; flex-direction:column; gap:3px; padding:0; overflow:visible; }
+.ather-category-button { display:flex; justify-content:flex-start; gap:11px; min-height:45px; padding:10px 12px; color:var(--ather-heading); font:600 14px/1.4 var(--font-montserrat),system-ui,sans-serif; background:transparent; border:0; box-shadow:none; border-radius:5px; white-space:normal; }
+.ather-category-button.is-current { background:var(--ather-card); color:var(--ather-primary); box-shadow:inset 3px 0 var(--ather-primary); }
+.ather-category-button:hover { background:var(--ather-card); }
+.ather-category-icon { width:18px; height:18px; }
+.ather-section { display:flex; flex-direction:column; gap:14px; padding:22px; }
+.ather-section h1 { font-size:30px; line-height:1.25; }
+.ather-section h2 { font-size:20px; }
+.ather-section p { line-height:1.65; }
+.ather-eyebrow { font-size:11px; text-transform:uppercase; letter-spacing:.08em; font-weight:700; color:var(--ather-muted); }
+.ather-featured-grid, .ather-home-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.ather-featured { display:flex; align-items:center; gap:12px; min-width:0; background:var(--ather-card); border:1px solid var(--ather-border); border-radius:6px; padding:10px; cursor:pointer; }
+.ather-featured img { width:52px; height:52px; object-fit:contain; flex-shrink:0; }
+.ather-featured strong { display:block; font:650 14px/1.35 var(--font-montserrat),system-ui,sans-serif; color:var(--ather-heading); overflow-wrap:anywhere; }
+.ather-featured small { display:block; color:var(--ather-primary); font-size:12px; font-weight:600; margin-top:4px; }
+.ather-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.ather-product { display:flex; flex-direction:column; min-width:0; background:var(--ather-card); border:1px solid var(--ather-border); border-radius:8px; overflow:hidden; }
+.ather-product-art { position:relative; aspect-ratio: 1.45; background:var(--ather-surface); border-bottom:1px solid var(--ather-border); }
+.ather-product-image { display:grid; place-items:center; width:100%; height:100%; padding:15px; cursor:pointer; }
+.ather-product-image img { max-height:100%; max-width:82%; width:auto; height:auto; object-fit:contain; }
+.ather-product-body { display:flex; flex-direction:column; flex:1; gap:10px; padding:16px 12px 12px; text-align:center; }
+.ather-product-body h3 { font-size:18px; line-height:1.4; overflow-wrap:anywhere; }
+.ather-product-price { color:var(--ather-primary); font-weight:650; font-size:15px; }
+.ather-product-actions { display:flex; gap:7px; margin-top:auto; padding-top:5px; }
+.ather-product-actions .ather-button { font-size:13px; }
+@media(max-width:1050px){.ather-commerce{grid-template-columns:215px minmax(0,1fr);gap:16px}.ather-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ather-section{padding:16px}}
+@media(max-width:767px){.ather-commerce{grid-template-columns:1fr}.ather-sidebar{gap:10px}.ather-hero-grid{grid-template-columns:1fr 1fr;grid-template-areas:'logo logo' 'play discord';min-height:0;gap:26px 10px;padding-block:35px 28px}.ather-hero-brand img{max-height:150px}.ather-hero-action strong{font-size:15px}.ather-hero-action small{font-size:11px}.ather-hero-round{width:38px;height:38px;font-size:16px}.ather-hero-play,.ather-hero-discord{justify-self:center}.ather-header-wrap{padding-top:12px}.ather-category-scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ather-sidebar > section{display:flex}.ather-section h1{font-size:25px}.ather-home-links{grid-template-columns:1fr}}
+@media(max-width:480px){.ather-grid,.ather-featured-grid{grid-template-columns:1fr}.ather-section{padding:14px}.ather-hero-action{gap:7px}.ather-hero-round{width:33px;height:33px}.ather-category-button{padding:9px 7px;font-size:13px}}
+
+.ather-sidebar-widgets { display:flex; flex-direction:column; gap:16px; }
+.ather-sidebar-widgets:empty { display:none; }
+@media(max-width:767px){.ather-sidebar{display:contents}.ather-account{order:0}.ather-category-nav{order:1}.ather-main{order:2}.ather-sidebar-widgets{order:3}}
+.ather-product-image img { position:absolute; inset:10%; margin:auto; max-width:80%; max-height:80%; }
+.ather-toast { box-shadow:none; }
+
+.ather-masthead { background:var(--ather-bg); }
+.ather-header-wrap { position:relative; z-index:30; padding-block:24px 0; }
+.ather-header-shell { position:relative; padding-inline:20px; border-radius:9px; }
+.ather-header-grid { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:18px; min-height:68px; }
+.ather-nav-brand { display:flex; align-items:center; gap:10px; min-width:0; justify-self:start; color:var(--ather-heading); font:750 20px/1.25 var(--font-montserrat),system-ui,sans-serif; }
+.ather-nav-brand span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ather-nav-emblem { flex:none; width:30px; height:30px; object-fit:contain; border-radius:5px; }
+.ather-desktop-nav { display:flex; justify-content:center; flex-wrap:wrap; gap:3px; padding-block:8px; max-width:580px; }
+.ather-nav-link { min-height:40px; padding:8px 13px; font-size:14px; }
+.ather-header-actions { display:flex; align-items:center; justify-self:end; gap:8px; min-width:0; }
+.ather-header-account,.ather-header-cart { padding-inline:12px; }
+.ather-account-name { max-width:100px; }
+.ather-account-chevron { font-size:10px; opacity:.7; }
+.ather-cart-count { display:grid; place-items:center; min-width:22px; height:22px; padding-inline:4px; border-radius:4px; background:#0002; font-size:12px; font-variant-numeric:tabular-nums; }
+.ather-mobile-toggle,.ather-mobile-nav { display:none; }
+.ather-account-menu { position:absolute; top:calc(100% + 10px); right:0; z-index:40; width:210px; padding:6px; box-shadow:0 12px 24px #0005; }
+.ather-account-menu-item { display:flex; gap:9px; align-items:center; width:100%; text-align:left; padding:10px 12px; border-radius:5px; cursor:pointer; font-size:13px; }
+.ather-account-menu-item:hover { background:var(--ather-card); }
+.ather-hero-grid { grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr); min-height:310px; padding-block:42px 48px; align-items:end; gap:clamp(16px,3vw,42px); }
+.ather-hero-brand { min-width:0; justify-self:center; width:100%; text-shadow:0 3px 18px #0005; }
+.ather-hero-brand img { width:min(100%,var(--ather-hero-logo)); max-height:210px; }
+.ather-wordmark { overflow-wrap:anywhere; font-size:clamp(44px,6.5vw,82px); }
+.ather-hero-action { min-width:0; max-width:100%; padding:5px 0; gap:12px; align-items:center; }
+.ather-hero-action-copy { min-width:0; gap:2px; }
+.ather-hero-action small { display:block; margin-top:1px; font-weight:600; }
+.ather-hero-hint { display:flex; align-items:center; gap:5px; color:var(--ather-muted); font-size:11px; }
+.ather-hero-round { width:54px; height:54px; font-size:21px; }
+.ather-hero-play { justify-self:center; flex-direction:row-reverse; text-align:right; }
+.ather-hero-play .ather-hero-action-copy { align-items:flex-end; }
+.ather-hero-discord { justify-self:center; text-align:left; }
+.ather-commerce { grid-template-columns:260px minmax(0,1fr); gap:24px; padding-top:0; }
+.ather-sidebar { gap:14px; }
+.ather-account { min-height:76px; padding:14px; border-radius:8px; transition:background .16s ease; }
+.ather-account:disabled { cursor:wait; }
+.ather-account-avatar { overflow:hidden; }
+.ather-account-avatar img { width:100%; height:100%; object-fit:contain; image-rendering:pixelated; }
+.ather-category-nav { padding:8px; }
+.ather-category-title { color:var(--ather-muted); font-size:11px; font-weight:700; letter-spacing:.065em; text-transform:uppercase; padding:10px 12px 8px; }
+.ather-category-scroll { display:flex; flex-direction:column; gap:3px; padding:0; }
+.ather-category-button { width:100%; align-items:center; justify-content:flex-start; text-align:left; min-height:46px; font-size:14px; transition:background .15s,color .15s; }
+.ather-category-button span { overflow-wrap:anywhere; }
+.ather-category-button.is-child { font-size:13px; }
+.ather-category-icon { width:18px; height:18px; object-fit:contain; flex:none; color:var(--ather-muted); }
+.ather-category-button.is-current .ather-category-icon { color:var(--ather-primary); }
+.ather-category-arrow { color:var(--ather-muted); flex:none; font-size:12px; }
+.ather-category-mobile { display:none; }
+.ather-sidebar-widgets { gap:14px; }
+@media(max-width:1150px) {
+  .ather-header-grid { grid-template-columns:minmax(0,1fr) auto; gap:10px; }
+  .ather-desktop-nav { display:none; }
+  .ather-mobile-toggle { display:inline-flex; width:40px; padding:0; }
+  .ather-mobile-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; border-top:1px solid var(--ather-border); padding-block:10px 14px; }
+  .ather-mobile-nav .ather-nav-link { justify-content:flex-start; }
+}
+@media(min-width:768px) and (max-width:1050px) { .ather-commerce { grid-template-columns:220px minmax(0,1fr); gap:16px; } }
+@media(max-width:767px) {
+  .ather-header-wrap { padding-top:12px; }
+  .ather-header-shell { padding-inline:10px; }
+  .ather-header-grid { min-height:60px; }
+  .ather-nav-brand { font-size:17px; gap:7px; }
+  .ather-nav-emblem { width:24px; height:24px; }
+  .ather-header-actions { gap:6px; }
+  .ather-header-account,.ather-header-cart { padding-inline:9px; }
+  .ather-account-name,.ather-account-chevron,.ather-cart-label { display:none; }
+  .ather-hero-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-areas:'logo logo' 'play discord'; min-height:0; padding-block:32px 30px; gap:25px 12px; }
+  
+  
+  
+  .ather-hero-brand img { max-height:155px; }
+  .ather-hero-action { flex-direction:row; text-align:left; padding:3px 0; gap:8px; }
+  .ather-hero-play .ather-hero-action-copy { align-items:flex-start; }
+  .ather-hero-action strong { font-size:15px; }
+  .ather-hero-action small { font-size:11px; }
+  .ather-hero-round { width:38px; height:38px; font-size:16px; }
+  .ather-hero-hint { font-size:10px; }
+  .ather-commerce { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .ather-category-title { display:none; }
+  .ather-category-mobile { display:flex; width:100%; justify-content:space-between; align-items:center; text-align:left; padding:8px 12px; min-height:48px; color:var(--ather-heading); cursor:pointer; }
+  .ather-category-mobile small { display:block; font-size:11px; color:var(--ather-muted); }
+  .ather-category-mobile strong { display:block; font-size:14px; }
+  .ather-category-mobile svg { color:var(--ather-primary); transition:transform .18s; }
+  .ather-category-mobile svg.is-expanded { transform:rotate(180deg); }
+  .ather-category-scroll { display:none; }
+  .ather-category-scroll.is-expanded { display:flex; border-top:1px solid var(--ather-border); padding-top:6px; }
+  .ather-account { min-height:64px; }
+}
+@media(max-width:360px) { .ather-nav-emblem { display:none; } .ather-header-actions { gap:4px; } .ather-hero-round { width:32px; height:32px; font-size:14px; } }
+@media(prefers-reduced-motion:reduce) { .ather-hero-round,.ather-category-button,.ather-category-mobile svg,.ather-account { transition:none; } }
+
+body { font-size: 14px; font-weight: 500; line-height: 1.5; }
+h1, h2, h3, h4, h5, h6 { font-weight: 600; letter-spacing: .02em; }
+.ather-button, .ather-button-primary, .ather-button-secondary { font-weight: 600; }
+.ather-nav-brand { font-weight: 700; letter-spacing: .1px; }
+.ather-nav-link { font-weight: 600; letter-spacing: .25px; }
+.ather-wordmark { font-weight: 700; letter-spacing: -.025em; }
+.ather-hero-brand small { font-weight: 600; letter-spacing: 1.6px; }
+.ather-hero-action strong { font-size: 16px; font-weight: 600; letter-spacing: .6px; }
+.ather-hero-action small { font-size: 12px; font-weight: 600; letter-spacing: .35px; }
+.ather-hero-hint { font-weight: 500; }
+.ather-announcement-copy h2 { font-weight: 600; letter-spacing: .25px; }
+.ather-account strong { font-weight: 600; font-size: 14px; }
+.ather-account small { font-weight: 500; font-size: 12px; }
+.ather-category-title { color: var(--ather-primary); font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+.ather-category-button { font-weight: 600; letter-spacing: .5px; }
+.ather-category-mobile strong { font-weight: 600; }
+.ather-section h1 { font-size: 32px; font-weight: 600; letter-spacing: 1px; }
+.ather-section h2 { font-size: 14px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: var(--ather-primary); }
+.ather-section p { font-size: 14px; font-weight: 500; line-height: 1.6; }
+.ather-section .ather-eyebrow { color: var(--ather-primary); font-size: 13px; font-weight: 600; letter-spacing: 1.2px; }
+.ather-featured strong { font-size: 14px; font-weight: 600; letter-spacing: .5px; }
+.ather-featured small { font-size: 13px; font-weight: 600; }
+.ather-product-body h3 { font-size: 16px; font-weight: 600; letter-spacing: .5px; line-height: 1.5; }
+.ather-product-price { font-size: 16px; font-weight: 600; letter-spacing: .5px; }
+.ather-product-actions .ather-button { font-size: 12px; font-weight: 600; }
+.ather-category-heading { font-weight: 600; letter-spacing: 1px; }
+.ather-category-description, .store-description, .store-description p { font-size: 14px; font-weight: 500; line-height: 1.6; }
+.store-description h1, .store-description h2, .store-description h3, .store-description strong { font-weight: 600; }
+.ather-field, .ather-edition { font-weight: 500; }
+.ather-cart-item-name, .ather-cart-item-price, .ather-cart-code-actions .ather-code-tile, .ather-toast-message { font-weight: 600; }
+.ather-home-links > :only-child { grid-column: 1 / -1; }
+@media (max-width:767px) {
+  .ather-section h1 { font-size: 25px; letter-spacing: .5px; }
+  .ather-hero-action strong { font-size: 14px; }
+  .ather-hero-action small { font-size: 11px; }
+}
+
+
+body { font-size:16px; font-weight:500; line-height:1.65; }
+.ather-panel, .ather-featured, .ather-product { border:0; box-shadow:none; }
+.ather-header-shell { background:color-mix(in srgb, var(--ather-surface) 94%, transparent); }
+.ather-button-secondary { border:0; }
+.ather-product-art { border:0; }
+.ather-category-button.is-current { box-shadow:none; background:var(--ather-card); color:var(--ather-primary); }
+.ather-category-button:active { transform:none; }
+.ather-category-button { min-height:48px; font-size:16px; letter-spacing:.2px; }
+.ather-category-button.is-child { font-size:15px; }
+.ather-category-title { font-size:14px; letter-spacing:.8px; padding-bottom:10px; }
+.ather-category-icon { width:20px; height:20px; }
+.ather-category-nav { padding:12px; }
+.ather-sidebar { gap:16px; }
+.ather-sidebar-widgets { gap:16px; }
+.ather-nav-brand { font-size:22px; font-weight:700; }
+.ather-nav-link { font-size:15px; letter-spacing:0; }
+.ather-header-account,.ather-header-cart { font-size:14px; }
+.ather-header-grid { min-height:64px; }
+.ather-hero-grid { align-items:center; min-height:330px; padding-block:30px 40px; gap:24px; }
+.ather-hero-brand img { width:min(100%,360px); max-height:260px; object-fit:contain; }
+.ather-hero-brand { text-shadow:0 2px 12px #0009; }
+.ather-hero-action { text-shadow:0 1px 5px #000b; }
+.ather-hero-action strong { font-size:20px; font-weight:600; letter-spacing:.1px; }
+.ather-hero-action small { font-size:14px; color:var(--ather-heading); font-weight:500; letter-spacing:0; }
+.ather-hero-hint { font-size:12px; color:var(--ather-text); }
+.ather-hero-round { width:56px; height:56px; font-size:23px; text-shadow:none; }
+.ather-account { min-height:78px; }
+.ather-account strong { font-size:16px; }
+.ather-account small { font-size:13px; line-height:1.45; }
+.ather-account-avatar { font-size:20px; }
+.ather-section { gap:18px; padding:24px; }
+.ather-section h1 { font-size:32px; letter-spacing:0; font-weight:600; }
+.ather-section > h2 { font-size:18px; letter-spacing:.65px; font-weight:600; }
+.ather-section p { font-size:16px; line-height:1.7; }
+.ather-featured-grid { gap:12px; }
+.ather-featured { min-height:82px; padding:14px 16px; gap:16px; }
+.ather-featured img { width:58px; height:58px; }
+.ather-featured strong { font-size:17px; letter-spacing:0; }
+.ather-featured small { font-size:15px; }
+.ather-featured > svg { font-size:13px; color:var(--ather-muted); }
+.ather-product-body { padding:20px 16px 16px; gap:12px; }
+.ather-product-body h3 { font-size:19px; letter-spacing:0; }
+.ather-product-price { font-size:17px; letter-spacing:0; }
+.ather-product-actions .ather-button { font-size:14px; min-height:44px; }
+.ather-category-description, .store-description, .store-description p { font-size:16px; line-height:1.75; font-weight:500; }
+.ather-store-copy .store-description { overflow-wrap:anywhere; }
+.ather-store-copy .store-description h1 { font-size:30px; font-weight:600; color:var(--ather-heading); text-transform:none; letter-spacing:0; }
+.ather-store-copy .store-description h2 { font-size:25px; font-weight:600; color:var(--ather-heading); text-transform:none; letter-spacing:0; }
+.ather-store-copy .store-description h3 { font-size:20px; font-weight:600; color:var(--ather-heading); }
+.ather-store-copy .store-description h4 { font-size:17px; }
+.ather-store-copy .store-description a { color:var(--ather-primary); text-decoration:underline; text-underline-offset:3px; }
+.ather-store-copy .store-description ul,.ather-store-copy .store-description ol { padding-inline-start:24px; margin-block:12px; }
+.ather-store-copy .store-description ul { list-style:disc; }
+.ather-store-copy .store-description ol { list-style:decimal; }
+.ather-store-copy .store-description li { margin-block:4px; }
+.ather-store-copy .store-description > :last-child { margin-bottom:0; }
+.ather-store-copy { overflow-x:auto; }
+@media (max-width:1050px) { .ather-section { padding:20px; } .ather-account strong { font-size:15px; } .ather-featured { padding:12px; gap:10px; } .ather-featured img { width:46px; height:46px; } }
+@media (max-width:767px) { .ather-hero-grid { min-height:0; padding-block:28px; gap:20px 12px; } .ather-hero-brand img { max-height:190px; width:min(100%,280px); } .ather-hero-action strong { font-size:16px; } .ather-hero-action small { font-size:12px; } .ather-hero-round { width:40px; height:40px; font-size:17px; } .ather-hero-hint { font-size:11px; } .ather-section { padding:18px; gap:14px; } .ather-section h1 { font-size:27px; } .ather-category-scroll.is-expanded { border-top:0; } .ather-category-mobile strong { font-size:16px; } .ather-featured strong { font-size:16px; } .ather-featured small { font-size:14px; } .ather-nav-brand { font-size:18px; } }
+
+.ather-hero-grid { grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr); align-items:center; min-height:320px; padding-block:28px 44px; gap:24px; }
+.ather-hero-brand { display:grid; place-items:center; min-height:190px; }
+.ather-hero-brand img { display:block; width:min(100%,390px); height:auto; max-height:230px; object-fit:contain; filter:drop-shadow(0 6px 16px #0005); }
+.ather-hero-action { gap:16px; align-self:center; }
+.ather-hero-play { justify-self:end; }
+.ather-hero-discord { justify-self:start; }
+.ather-hero-action strong { font-size:24px; line-height:1.25; font-weight:600; }
+.ather-hero-action small { font-size:16px; line-height:1.4; font-weight:500; color:var(--ather-text); }
+.ather-hero-round { width:64px; height:64px; font-size:26px; }
+.ather-commerce { grid-template-columns:300px minmax(0,1fr); gap:24px; }
+.ather-sidebar,.ather-sidebar-widgets,.ather-main { gap:20px; }
+.ather-account { min-height:96px; padding:18px; gap:14px; }
+.ather-account strong { font-size:18px; font-weight:600; line-height:1.35; }
+.ather-account small { font-size:15px; line-height:1.4; margin-top:4px; }
+.ather-account-player,.ather-account-avatar { width:52px; height:52px; flex:none; object-fit:contain; border-radius:5px; }
+.ather-account > svg { flex:none; font-size:15px; }
+.ather-category-nav { padding:16px; }
+.ather-category-title { font-size:15px; padding:6px 10px 14px; letter-spacing:.6px; }
+.ather-category-scroll { gap:5px; }
+.ather-category-button { min-height:54px; font-size:17px; padding-block:12px; }
+.ather-category-button.is-child { font-size:16px; }
+.ather-category-arrow { font-size:14px; }
+.ather-sidebar-retry { background:var(--ather-surface); color:var(--ather-primary); padding:12px; border-radius:6px; cursor:pointer; }
+.ather-inner-page { padding:0; }
+.ather-inner-page > h1 { font-size:30px; line-height:1.3; font-weight:600; }
+.ather-transaction-page { padding-block:20px 48px; }
+.ather-section { padding:26px; gap:18px; }
+.ather-section .ather-category-heading { font-size:30px; line-height:1.3; }
+.ather-category-description { margin-top:10px; }
+.ather-grid { gap:18px; }
+.ather-product { background:var(--ather-card); border-radius:8px; overflow:hidden; }
+.ather-product-art { background:var(--ather-card); aspect-ratio:1.4; min-height:150px; }
+.ather-product-image { padding:24px; }
+.ather-product-image img { inset:0; max-width:72%; max-height:72%; width:auto; height:auto; }
+.ather-product-body { background:var(--ather-card); gap:7px; padding:8px 16px 18px; }
+.ather-product-body h3 { font-size:20px; line-height:1.35; font-weight:600; }
+.ather-product-body .ather-product-price { font-size:18px; line-height:1.35; font-weight:600; }
+.ather-product-actions { gap:8px; padding-top:13px; }
+.ather-product-actions .ather-button { font-size:15px; height:46px; min-height:46px; }
+.ather-product-actions .ather-button:last-child:not(:first-child) { width:46px; }
+.ather-cart-drawer { width:min(100%,510px); max-width:510px; border:0; border-radius:0; }
+.ather-cart-header { padding:24px; background:var(--ather-surface); border-bottom:1px solid var(--ather-border); flex-shrink:0; }
+.ather-cart-title { font-size:26px; font-weight:600; line-height:1.25; letter-spacing:0; }
+.ather-cart-count-label { font-size:18px; color:var(--ather-primary); }
+.ather-cart-player { margin-top:12px; font-size:15px; color:var(--ather-text); }
+.ather-cart-player-avatar { width:34px; height:34px; object-fit:contain; }
+.ather-cart-list { padding:20px 24px; gap:14px; }
+.ather-cart-item { grid-template-columns:80px minmax(0,1fr) auto; gap:14px; padding:14px; background:var(--ather-card); border-radius:8px; align-items:start; }
+.ather-cart-item-media { width:80px; height:88px; background:var(--ather-surface); border-radius:6px; display:grid; place-items:center; }
+.ather-cart-item-art { width:64px; height:72px; object-fit:contain; }
+.ather-cart-item-name { font-size:17px; font-weight:600; }
+.ather-cart-item-price { font-size:16px; font-weight:600; }
+.ather-cart-quantity { margin-top:12px; gap:2px; width:max-content; border-radius:5px; background:var(--ather-surface); font-size:15px; font-weight:600; }
+.ather-cart-quantity button,.ather-cart-remove { width:34px; height:34px; border-radius:5px; }
+.ather-cart-quantity button:hover:not(:disabled),.ather-cart-remove:hover:not(:disabled) { background:var(--ather-bg); color:var(--ather-heading); }
+.ather-cart-item-side { gap:8px; }
+.ather-cart-remove { color:var(--ather-text); }
+.ather-cart-drawer .ather-cart-summary { display:grid; gap:18px; padding:22px 24px max(24px,env(safe-area-inset-bottom)); border-top:1px solid var(--ather-border); overflow-y:auto; }
+.ather-cart-code-actions { gap:8px; }
+.ather-cart-code-actions .ather-code-tile { background:var(--ather-card); color:var(--ather-heading); min-height:48px; font-size:13px; font-weight:600; border-radius:6px; }
+.ather-cart-code-actions .ather-code-tile > svg,.ather-code-label small { color:var(--ather-primary); }
+.ather-cart-totals { display:grid; gap:10px; font-size:16px; }
+.ather-cart-total { padding-top:12px; border-top:1px solid var(--ather-border); color:var(--ather-heading); font-size:19px; font-weight:600; }
+.ather-cart-checkout { height:52px; font-size:16px; font-weight:600; }
+@media(max-width:1150px) { .ather-commerce { grid-template-columns:270px minmax(0,1fr); gap:20px; } .ather-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .ather-account { padding:14px; gap:10px; } .ather-account strong { font-size:17px; } .ather-account small { font-size:13px; } .ather-hero-action strong { font-size:21px; } .ather-hero-action small { font-size:14px; } .ather-hero-round { width:56px; height:56px; font-size:23px; } }
+@media(max-width:767px) { .ather-commerce { grid-template-columns:minmax(0,1fr); gap:16px; } .ather-hero-grid { grid-template-columns:repeat(2,minmax(0,1fr)); min-height:0; padding-block:24px 30px; gap:18px 12px; } .ather-hero-brand { min-height:100px; } .ather-hero-brand img { width:min(100%,280px); max-height:165px; } .ather-hero-action { gap:8px; justify-self:center; } .ather-hero-action strong { font-size:17px; } .ather-hero-action small { font-size:12px; } .ather-hero-round { width:40px; height:40px; font-size:18px; } .ather-account { min-height:82px; } .ather-category-nav { padding:10px; } .ather-section { padding:18px; gap:15px; } .ather-section .ather-category-heading,.ather-inner-page > h1 { font-size:26px; } }
+@media(max-width:480px) { .ather-grid { grid-template-columns:minmax(0,1fr); } .ather-product-art { aspect-ratio:1.6; } .ather-cart-header { padding:18px; } .ather-cart-title { font-size:23px; } .ather-cart-list { padding:16px; } .ather-cart-item { grid-template-columns:58px minmax(0,1fr) auto; gap:9px; padding:10px; } .ather-cart-item-media { width:58px; height:70px; } .ather-cart-item-art { width:48px; height:58px; } .ather-cart-item-name,.ather-cart-item-price { font-size:15px; } .ather-cart-drawer .ather-cart-summary { padding:16px 18px max(18px,env(safe-area-inset-bottom)); gap:14px; } .ather-cart-code-actions .ather-code-tile { font-size:12px; flex-direction:column; min-height:53px; } }
+
+/* Website-specific content; existing commerce rules are unchanged. */
+.ather-store-header { display:flex; justify-content:space-between; align-items:center; min-height:64px; gap:12px; }
+.ather-back-home { display:inline-flex; align-items:center; gap:9px; color:var(--ather-heading); font-size:14px; font-weight:600; }
+.ather-back-home svg { color:var(--ather-primary); }
+.ather-website-content { padding-bottom:46px; }
+.ather-home-layout,.ather-rules-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:24px; align-items:start; }
+
+.ather-rules-layout { grid-template-columns:minmax(220px,1fr) minmax(0,3fr); }
+.ather-content-panel { padding:26px; min-width:0; display:flex; flex-direction:column; gap:18px; }
+.ather-content-panel h1,.ather-news-page h1 { color:var(--ather-heading); font-size:30px; font-weight:650; line-height:1.3; overflow-wrap:anywhere; }
+.ather-content-panel h2 { font-size:19px; color:var(--ather-heading); font-weight:650; }
+.ather-prose { font-size:16px; line-height:1.8; color:var(--ather-text); overflow-wrap:anywhere; }
+.ather-home-news { gap:12px; }
+.ather-home-news-item { background:var(--ather-card); border-radius:6px; padding:14px; display:flex; flex-direction:column; gap:6px; min-width:0; }
+.ather-home-news-item strong { color:var(--ather-heading); font-size:14px; font-weight:600; line-height:1.5; overflow-wrap:anywhere; }
+.ather-home-news-item time,.ather-news-time,.ather-news-copy time { color:var(--ather-muted); font-size:13px; }
+.ather-home-news-item:hover strong,.ather-news-row:hover h2,.ather-news-back:hover { color:var(--ather-primary); }
+.ather-news-more,.ather-news-back { display:inline-flex; align-items:center; gap:8px; color:var(--ather-primary); font-size:14px; font-weight:600; width:fit-content; }
+.ather-news-more { margin-top:5px; }
+.ather-rule-nav { gap:9px; }
+.ather-rule-nav h2 { margin-bottom:8px; }
+.ather-rule-choice { border-radius:6px; background:var(--ather-card); color:var(--ather-heading); padding:14px; display:flex; align-items:center; justify-content:space-between; gap:8px; text-align:left; font-weight:600; font-size:14px; }
+.ather-rule-choice svg { flex-shrink:0; font-size:12px; }
+.ather-rule-choice.is-active { background:color-mix(in srgb,var(--ather-primary) 12%,var(--ather-card)); color:var(--ather-primary); }
+.ather-rule-list { display:grid; gap:0; }
+.ather-rule-list > div { padding:17px 0; border-top:1px solid var(--ather-border); }
+.ather-rule-list h3 { color:var(--ather-heading); font-size:17px; font-weight:600; margin-bottom:6px; }
+.ather-rule-list p { line-height:1.75; font-size:15px; overflow-wrap:anywhere; }
+.ather-vote-rewards { display:flex; align-items:center; gap:16px; background:var(--ather-card); padding:18px; border-radius:6px; }
+.ather-vote-rewards svg { color:var(--ather-primary); width:30px; height:30px; flex-shrink:0; }
+.ather-vote-rewards p { font-size:15px; line-height:1.6; }
+.ather-vote-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.ather-vote-link { display:flex; align-items:center; justify-content:center; gap:12px; text-align:center; min-height:54px; padding:14px; }
+.ather-vote-link svg { flex-shrink:0; font-size:14px; }
+.ather-news-page,.ather-news-list,.ather-news-detail { display:flex; flex-direction:column; gap:18px; }
+.ather-news-row { display:flex; align-items:center; padding:18px; gap:22px; min-width:0; }
+.ather-news-thumb { width:160px; aspect-ratio:16/10; object-fit:cover; border-radius:6px; flex:none; }
+.ather-news-copy { display:flex; flex-direction:column; gap:6px; flex:1; min-width:0; overflow-wrap:anywhere; }
+.ather-news-copy h2 { color:var(--ather-heading); font-size:19px; line-height:1.4; font-weight:650; }
+.ather-news-copy p { font-size:15px; color:var(--ather-text); }
+.ather-news-arrow { color:var(--ather-primary); flex:none; }
+.ather-news-cover { width:100%; max-height:440px; aspect-ratio:16/7; border-radius:6px; object-fit:cover; filter:brightness(.94); }
+.ather-markdown > * + * { margin-top:1em; }
+.ather-markdown h2,.ather-markdown h3 { color:var(--ather-heading); font-weight:650; margin-top:1.5em; }
+.ather-markdown ul,.ather-markdown ol { padding-left:1.5em; }
+.ather-markdown ul { list-style:disc; } .ather-markdown ol { list-style:decimal; }
+.ather-markdown a { color:var(--ather-primary); text-decoration:underline; }
+.ather-markdown img { max-width:100%; border-radius:6px; }
+.ather-markdown pre,.ather-markdown table { display:block; max-width:100%; overflow:auto; }
+.ather-markdown td,.ather-markdown th { padding:8px; border:1px solid var(--ather-border); }
+.ather-staff-card { background:var(--ather-card); padding:14px 16px; display:flex; gap:15px; align-items:center; min-height:104px; min-width:0; }
+.ather-staff-avatar { width:58px; height:58px; object-fit:contain; flex:none; }
+.ather-staff-role {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 4px 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  color: var(--ather-staff-role-ink,var(--ather-account-ink,var(--ather-bg)));
+  background: var(--ather-staff-role-color, var(--ather-primary));
+}
+@media(max-width:767px) {
+  .ather-content-panel { padding:18px; gap:15px; }
+  .ather-content-panel h1,.ather-news-page h1 { font-size:25px; }
+  .ather-home-layout,.ather-rules-layout { grid-template-columns:minmax(0,1fr); gap:16px; }
+  .ather-rule-nav { gap:6px; }
+  .ather-vote-grid { grid-template-columns:minmax(0,1fr); }
+  .ather-website-content { padding-bottom:26px; }
+  .ather-news-row { gap:12px; padding:14px; }
+  .ather-news-thumb { width:88px; }
+  .ather-news-copy h2 { font-size:16px; }
+  .ather-news-copy p { font-size:13px; }
+  .ather-back-home { font-size:12px; gap:6px; }
+}
+
+/* Shared masthead */
+.ather-masthead-image { z-index: -3; }
+/* Palette-aware scrim. Light themes blend the image into the page throughout the hero; dark themes retain the cinematic fade. */
+.ather-masthead { background: var(--ather-hero-base,#151c26); }
+.ather-masthead::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: var(--ather-hero-scrim,linear-gradient(180deg,rgb(4 9 15 / 55%),rgb(4 9 15 / 62%)));
+}
+.ather-masthead::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 104px;
+  opacity:var(--ather-hero-fade-opacity,1);
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent 0%, color-mix(in srgb, var(--ather-bg) 15%, transparent) 28%, color-mix(in srgb, var(--ather-bg) 62%, transparent) 67%, var(--ather-bg) 100%);
+}
+.ather-hero-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.ather-hero-particles span {
+  position: absolute;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  background: var(--ather-hero-particle,color-mix(in srgb, var(--ather-primary) 28%, #fff));
+  box-shadow: var(--ather-hero-particle-glow,0 0 7px #ffffff55);
+  opacity: 0;
+  animation: ather-hero-float var(--dot-duration) var(--dot-delay) linear infinite;
+}
+@keyframes ather-hero-float {
+  0% { transform: translate3d(0, 25px, 0); opacity: 0; }
+  20% { opacity: .45; }
+  70% { opacity: .35; }
+  100% { transform: translate3d(var(--dot-drift), -65px, 0); opacity: 0; }
+}
+/* I04: compact gold square icons, clear Montserrat labels, balanced logo. */
+.ather-hero-grid { align-items: center; }
+.ather-hero-brand img {
+  width: min(100%, 330px);
+  max-height: 210px;
+}
+.ather-hero-action {
+  width: max-content;
+  max-width: 100%;
+  gap: 12px;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  text-shadow: 0 1px 4px #000c, 0 0 8px #0007;
+}
+.ather-hero-action-copy { gap: 3px; }
+.ather-hero-action strong {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: .025em;
+  text-transform: uppercase;
+  color: var(--ather-heading);
+}
+.ather-hero-action small {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  margin-top: 0;
+  color: var(--ather-heading);
+  opacity: 1;
+}
+.ather-hero-round {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  background: var(--ather-primary);
+  color: var(--ather-bg);
+  box-shadow: none;
+  text-shadow: none;
+  transition: none;
+}
+.ather-hero-round > svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+.ather-hero-play .ather-hero-round > svg { transform: translateX(1px); }
+/* Keep hero icon backgrounds and positions unchanged on interaction. */
+.ather-hero-action:hover .ather-hero-round,
+.ather-hero-action:active .ather-hero-round,
+.ather-hero-action:focus-visible .ather-hero-round {
+  background: var(--ather-primary);
+  transform: none;
+}
+.ather-hero-action:disabled, .ather-hero-unavailable { cursor: default; }
+.ather-hero-action:disabled .ather-hero-round,
+.ather-hero-unavailable .ather-hero-round {
+  background: var(--ather-primary);
+  transform: none;
+}
+@media (max-width: 1150px) {
+  .ather-hero-action strong { font-size: 17px; }
+  .ather-hero-action small { font-size: 13px; }
+}
+@media (max-width: 767px) {
+  .ather-hero-brand img { width: min(100%, 240px); max-height: 145px; }
+  .ather-hero-action { gap: 9px; }
+  .ather-hero-action strong { font-size: 15px; }
+  .ather-hero-action small { font-size: 12px; }
+  .ather-hero-round { width: 40px; height: 40px; }
+  .ather-hero-round > svg { width: 21px; height: 21px; }
+}
+@media (max-width: 380px) {
+  .ather-hero-action { gap: 6px; }
+  .ather-hero-action strong { font-size: 14px; }
+  .ather-hero-action small { font-size: 11px; }
+  .ather-hero-round { width: 36px; height: 36px; }
+  .ather-hero-round > svg { width: 19px; height: 19px; }
+}
+
+/* Only the individual controls are filled; the store masthead stays open. */
+.ather-store-header { min-height: 64px; background: transparent; border: 0; box-shadow: none; }
+.ather-store-header .ather-button { min-height: 44px; padding-inline: 14px; gap: 8px; }
+.ather-store-header .ather-button-secondary { background: var(--ather-surface); }
+.ather-store-header .ather-button-secondary:hover:not(:disabled) { background: var(--ather-card); }
+.ather-back-home { justify-content: center; white-space: nowrap; }
+.ather-back-home svg { flex-shrink: 0; }
+
+/* Consistent Montserrat controls and category links, regardless of text case. */
+.ather-button, .ather-button-primary, .ather-button-secondary {
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+.ather-button[data-size="md"] { font-size: 16px; }
+.ather-button[data-size="lg"] { font-size: 17px; }
+.ather-account-menu-item { font-size: 14px; font-weight: 600; }
+.ather-nav-link, .ather-category-button { font-weight: 600; letter-spacing: 0; }
+.ather-category-button { font-size: 17px; }
+.ather-category-button.is-child { font-size: 16px; }
+.ather-category-button span { white-space: normal; }
+
+/* Community pages: a single outer surface for each page's heading and content. */
+.ather-home-layout { grid-template-columns: minmax(0,1fr); }
+.ather-home-news { gap: 16px; }
+.ather-home-news-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.ather-home-news-header .ather-news-more { margin: 0; }
+.ather-home-news-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.ather-home-news-item { position: relative; min-height: 95px; padding: 16px 44px 16px 16px; justify-content: center; }
+.ather-home-news-item strong { font-size: 15px; }
+.ather-home-news-arrow { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--ather-primary); }
+.ather-community-page .ather-category-heading { letter-spacing: 0; }
+.ather-community-page h2.text-brand { color: var(--ather-primary); }
+.ather-page-description { color: var(--ather-text); font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+.ather-community-page header .ather-page-description { margin-top: 8px; }
+.ather-community-empty, .ather-faq-item, .ather-news-row { background: var(--ather-card); border-radius: 7px; }
+.ather-community-empty { padding: 16px; font-size: 15px; }
+.ather-faq-item summary { font-size: 15px; line-height: 1.5; }
+.ather-community-page .ather-staff-card { border-radius: 7px; }
+.ather-vote-note { font-size: 14px; line-height: 1.6; color: var(--ather-muted); }
+.ather-vote-link { justify-content: space-between; padding-inline: 20px; text-align: left; }
+
+@media (max-width: 767px) {
+  .ather-hero-play, .ather-hero-discord { justify-self: center; }
+  .ather-store-header { min-height: 52px; }
+  .ather-store-header .ather-button { min-height: 40px; padding-inline: 10px; }
+  .ather-button, .ather-button[data-size="sm"] { font-size: 14px; }
+  .ather-home-news-grid { grid-template-columns: minmax(0,1fr); }
+  .ather-home-news-item { min-height: 76px; }
+  .ather-category-button { font-size: 16px; }
+  .ather-category-button.is-child { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ather-hero-particles span { animation: none; opacity: .2; }
+}
+
+/* H08: centered, content-sized community navigation with a dedicated Store action.
+   The store's Home, account and cart header is independent. */
+.ather-website-header .ather-website-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 64px;
+  margin-inline: auto;
+  padding: 8px 20px;
+  background: var(--ather-surface);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: none;
+}
+.ather-website-header .ather-nav-link {
+  flex-direction: row;
+  gap: 10px;
+  padding: 10px 12px;
+  min-height: 44px;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ather-heading);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+.ather-website-header .ather-nav-link > svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.ather-website-header .ather-nav-link.is-current,
+.ather-website-header .ather-nav-link:hover {
+  color: var(--ather-primary);
+  background: transparent;
+  box-shadow: none;
+}
+.ather-website-header .ather-nav-link > span { min-width: 0; overflow-wrap: anywhere; }
+.ather-website-header .ather-website-nav .ather-nav-link { min-width: 0; white-space: normal; }
+.ather-website-header .ather-nav-link.ather-nav-store,
+.ather-website-header .ather-nav-link.ather-nav-store:hover,
+.ather-website-header .ather-nav-link.ather-nav-store.is-current,
+.ather-website-header .ather-nav-link.ather-nav-store:active {
+  background: var(--ather-primary);
+  color: var(--ather-account-ink,var(--ather-bg));
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  box-shadow: none;
+  transform: none;
+}
+.ather-website-header .ather-nav-link:focus-visible,
+.ather-website-header .ather-website-menu-toggle:focus-visible {
+  outline: 2px solid var(--ather-heading);
+  outline-offset: 3px;
+}
+.ather-website-mobile-controls,
+.ather-website-mobile-menu { display: none; }
+
+@media (max-width: 880px) {
+  .ather-website-header .ather-website-nav { display: none; }
+  .ather-website-header .ather-website-mobile-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    min-height: 64px;
+    margin-inline: auto;
+    padding: 5px 8px;
+    background: var(--ather-surface);
+    border: 0;
+    border-radius: 8px;
+    box-shadow: none;
+  }
+  .ather-website-header .ather-website-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ather-heading);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+  .ather-website-header .ather-website-menu-toggle > svg { width: 20px; height: 20px; flex: none; }
+  .ather-website-header .ather-website-menu-toggle:hover:not(:disabled),
+  .ather-website-header .ather-website-menu-toggle[aria-expanded="true"] {
+    color: var(--ather-primary);
+    background: transparent;
+    box-shadow: none;
+  }
+  .ather-website-header .ather-website-mobile-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    position: absolute;
+    inset-inline: 0;
+    width: calc(100% - 2 * clamp(16px, 3vw, 48px));
+    margin-inline: auto;
+    top: calc(100% + 8px);
+    background: var(--ather-surface);
+    padding: 10px;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: none;
+  }
+  .ather-website-mobile-menu .ather-nav-link {
+    justify-content: flex-start;
+    white-space: normal;
+  }
+  .ather-website-mobile-menu .ather-nav-link > span { overflow-wrap: anywhere; }
+}
+@media (max-width: 360px) {
+  .ather-website-header .ather-website-mobile-controls .ather-nav-link,
+  .ather-website-header .ather-website-menu-toggle {
+    font-size: 15px;
+    padding-inline: 9px;
+    gap: 7px;
+  }
+}
+
+/* v0.3.8 — consistent, static community and store controls */
+.ather-rule-nav { gap: 8px; padding: 22px; }
+.ather-rule-nav h2 { font-size: 20px; margin-bottom: 8px; }
+.ather-rule-choice {
+  background: transparent;
+  color: var(--ather-heading);
+  min-height: 48px;
+  padding: 12px 14px;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: none;
+}
+.ather-rule-choice.is-active { background: var(--ather-primary); color: var(--ather-bg); }
+.ather-rule-choice > svg { font-size: 13px; color: inherit; }
+.ather-content-panel > header .ather-page-description { margin-top: 8px; }
+.ather-vote-grid { gap: 12px; }
+.ather-vote-link {
+  min-height: 64px;
+  padding: 17px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: none;
+}
+.ather-vote-link:hover:not(:disabled), .ather-vote-link:active {
+  background: var(--ather-primary);
+  color: var(--ather-bg);
+  transform: none;
+  box-shadow: none;
+}
+.ather-vote-link svg { font-size: 15px; }
+
+.ather-store-header .ather-back-home {
+  background: transparent;
+  color: var(--ather-heading);
+  min-height: 44px;
+  padding: 10px 2px;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  gap: 9px;
+  text-shadow: 0 1px 5px #0009;
+  transition: none;
+}
+.ather-store-header .ather-back-home > svg { color: currentColor; width: 17px; height: 17px; }
+.ather-store-header .ather-back-home:hover, .ather-store-header .ather-back-home:active { color: var(--ather-heading); background: transparent; }
+.ather-store-header .ather-header-account,
+.ather-store-header .ather-header-cart {
+  min-height: 46px;
+  font-size: 16px;
+  gap: 9px;
+  transition: none;
+}
+.ather-store-header .ather-header-account:hover:not(:disabled) { background: var(--ather-surface); }
+.ather-store-header .ather-header-cart:hover:not(:disabled) { background: var(--ather-primary); }
+.ather-store-header .ather-header-account > img { width: 30px; height: 30px; flex-shrink: 0; }
+.ather-store-header .ather-account-chevron { font-size: 12px; }
+.ather-store-header .ather-header-actions { gap: 10px; }
+
+.ather-account {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  min-height: 88px;
+  padding: 16px;
+  gap: 12px;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  transition: none;
+}
+.ather-account:hover:not(:disabled), .ather-account:active { background: var(--ather-primary); transform: none; }
+.ather-account strong { font-size: 17px; font-weight: 650; line-height: 1.35; }
+.ather-account small { font-size: 14px; font-weight: 500; line-height: 1.45; margin-top: 3px; }
+.ather-account-player, .ather-account-avatar { width: 48px; height: 48px; }
+.ather-account > svg { font-size: 14px; }
+
+.ather-featured, .ather-featured:hover, .ather-featured:active {
+  background: var(--ather-card);
+  border: 0;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+.ather-cart-code-actions .ather-code-tile,
+.ather-cart-code-actions .ather-code-tile:hover:not(:disabled),
+.ather-cart-code-actions .ather-code-tile:active:not(:disabled) {
+  background: var(--ather-primary);
+  color: var(--ather-bg);
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+.ather-cart-code-actions .ather-code-tile { min-height: 46px; font-size: 14px; font-weight: 600; }
+.ather-cart-code-actions .ather-code-tile > svg { color: inherit; width: 14px; height: 14px; }
+.ather-cart-code-actions .ather-code-label small { color: inherit; font-size: 11px; }
+
+/* Shared dialog typography, including login, gifts, package details and codes. */
+.ather-dialog:not(.ather-drawer) {
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.ather-dialog:not(.ather-drawer) h2 { font-size: 23px; line-height: 1.3; font-weight: 650; }
+.ather-dialog:not(.ather-drawer) h3 { font-size: 17px; line-height: 1.4; font-weight: 600; }
+.ather-dialog:not(.ather-drawer) p { font-size: 15px; line-height: 1.65; }
+.ather-dialog:not(.ather-drawer) label,
+.ather-dialog:not(.ather-drawer) legend { font-size: 15px; font-weight: 600; line-height: 1.5; }
+.ather-dialog:not(.ather-drawer) input { font-family: inherit; font-size: 16px; min-height: 50px; }
+.ather-dialog:not(.ather-drawer) .ather-button { font-size: 16px; min-height: 48px; }
+.ather-dialog .ather-edition { min-height: 48px; font-size: 15px; font-weight: 600; box-shadow: none; transition: none; }
+.ather-dialog .ather-edition:not(.is-selected) { background: var(--ather-card); }
+.ather-dialog .ather-edition.is-selected { background: var(--ather-primary); color: var(--ather-bg); }
+.ather-login-dialog > div { padding: clamp(20px, 4vw, 28px); }
+.ather-login-dialog form { display: grid; gap: 18px; }
+.ather-login-dialog form > * { margin: 0; }
+.ather-dialog:not(.ather-drawer) .ather-field { padding: 13px 14px; }
+.ather-dialog:not(.ather-drawer) .ather-icon-button { font-size: 17px; }
+
+.ather-spinner {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: ather-spin .7s linear infinite;
+  vertical-align: middle;
+}
+@keyframes ather-spin { to { transform: rotate(360deg); } }
+.ather-button-is-loading { position: relative; cursor: wait !important; opacity: 1 !important; }
+.ather-button-loading-content { visibility: hidden; display: flex; align-items: center; justify-content: center; gap: inherit; min-width: 0; }
+.ather-button-spinner { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.ather-account[aria-busy="true"] > svg { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { .ather-spinner { animation-duration: 1.5s; } }
+@media (max-width: 767px) {
+  .ather-rule-nav { padding: 18px; }
+  .ather-vote-link, .ather-rule-choice { font-size: 15px; }
+  .ather-store-header .ather-back-home { font-size: 15px; }
+  .ather-store-header .ather-header-account,.ather-store-header .ather-header-cart { font-size: 15px; min-height: 42px; }
+  .ather-account { min-height: 80px; }
+  .ather-account small { font-size: 13px; }
+  .ather-cart-code-actions .ather-code-tile { font-size: 13px; min-height: 50px; }
+}
+@media (max-width: 380px) {
+  .ather-dialog:not(.ather-drawer) h2 { font-size: 21px; }
+  .ather-dialog .ather-edition { font-size: 13px; }
+  .ather-cart-code-actions .ather-code-tile { font-size: 12px; }
+}
+.ather-dialog:not(.ather-drawer) p.font-display.text-brand { font-size: 20px; }
+.ather-dialog:not(.ather-drawer) p.font-display.text-brand.text-sm { font-size: 16px; }
+.ather-cart-quantity button[aria-busy="true"],.ather-cart-remove[aria-busy="true"] { opacity: 1; cursor: wait; }
+
+
+/* Native comparison / product card and masthead finishing pass. */
+.ather-masthead .ather-hero-action,
+.ather-masthead .ather-hero-action strong,
+.ather-masthead .ather-hero-action small,
+.ather-masthead .ather-hero-brand { color: var(--ather-hero-ink,#F8FAFC); text-shadow: none; }
+.ather-masthead .ather-hero-action small { color: var(--ather-hero-secondary-ink,#E5EBF3); }
+.ather-masthead .ather-hero-grid { padding-bottom: 80px; }
+.ather-masthead .ather-hero-particles { bottom: 104px; }
+.ather-store-header .ather-back-home,
+.ather-store-header .ather-back-home:hover,
+.ather-store-header .ather-back-home:active {
+  min-height: 46px; padding: 10px 15px; border-radius: var(--ather-button-radius);
+  background: var(--ather-surface); color: var(--ather-heading);
+  text-shadow: none; box-shadow: none; transform: none;
+}
+.ather-product-details {
+  display:flex; flex-direction:column; flex:1; width:100%; min-width:0;
+  border:0; background:var(--ather-card); color:var(--ather-heading);
+  cursor:pointer; text-align:center; border-radius:6px;
+}
+.ather-product-details:focus-visible { outline:2px solid var(--ather-primary); outline-offset:-3px; }
+.ather-product-details .ather-product-art { display:block; width:100%; flex:none; height:auto; padding:0; }
+.ather-product-details .ather-product-summary { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; flex:1; padding:10px 16px 8px; width:100%; }
+.ather-product-details .ather-product-name { font-size:20px; font-weight:650; line-height:1.35; overflow-wrap:anywhere; }
+.ather-product-details .ather-product-price { font-size:18px; font-weight:650; line-height:1.35; }
+.ather-product .ather-product-body { flex:none; padding:8px 16px 16px; }
+.ather-product .ather-product-actions { padding-top:0; margin-top:0; gap:8px; }
+.ather-product-actions .ather-purchase-button,.ather-product-actions .ather-gift-button {
+  min-height:48px; height:48px; border-radius:6px; background:var(--ather-primary); color:var(--ather-bg);
+  font-size:15px; font-weight:650; padding:0 8px; transition:none; box-shadow:none;
+}
+.ather-product-actions .ather-purchase-button { flex:1; min-width:0; gap:8px; }
+.ather-product-actions .ather-gift-button.ather-button:last-child:not(:first-child) { width:48px; flex:none; padding:0; }
+.ather-product-actions .ather-button svg { width:17px; height:17px; flex:none; }
+.ather-product-actions .ather-button:hover:not(:disabled),.ather-product-actions .ather-button:active:not(:disabled) { background:var(--ather-primary); box-shadow:none; transform:none; }
+@media(max-width:767px) {
+  .ather-masthead::after { height:48px; }
+  .ather-masthead .ather-hero-grid { padding-bottom:62px; }
+  .ather-masthead .ather-hero-particles { bottom:48px; }
+  .ather-store-header .ather-back-home,.ather-store-header .ather-back-home:hover,.ather-store-header .ather-back-home:active { min-height:42px; padding-inline:12px; }
+}
+@media(max-width:420px) {
+  .ather-store-header .ather-back-home,.ather-store-header .ather-back-home:hover,.ather-store-header .ather-back-home:active { padding-inline:10px; }
+}
+/* Give purchase buttons enough room even in the narrow CMS/tablet preview. */
+.ather-grid { grid-template-columns:repeat(auto-fill,minmax(max(min(100%,238px),calc((100% - 36px)/3)),1fr)); }
+
+/* Native storefront: flat category navigation with standardized icon slots,
+   outlined featured products, and a brand-filled diagonal player card. */
+.ather-commerce .ather-category-icon-slot {
+  width:36px; height:36px; flex:0 0 36px;
+  display:grid; place-items:center; color:var(--ather-muted);
+}
+.ather-commerce .ather-category-button.is-current .ather-category-icon-slot { color:var(--ather-primary); }
+.ather-commerce .ather-category-icon-slot svg.ather-category-icon {
+  width:24px; height:24px; color:inherit;
+}
+.ather-commerce .ather-category-icon-slot img.ather-category-artwork {
+  width:32px; height:32px; object-fit:contain;
+}
+.ather-commerce .ather-category-arrow {
+  width:14px; height:14px; flex:none; color:var(--ather-muted);
+}
+.ather-commerce .ather-account,
+.ather-commerce .ather-account:hover:not(:disabled),
+.ather-commerce .ather-account:active {
+  background:var(--ather-primary); color:var(--ather-account-ink,var(--ather-bg));
+  border:0; border-bottom:5px solid var(--ather-depth);
+  border-radius:8px; box-shadow:none; transform:none; transition:none;
+  min-height:100px; gap:12px; padding:16px;
+}
+.ather-commerce .ather-account::before {
+  content:""; z-index:-1; position:absolute; inset:0; width:auto; height:auto;
+  background:color-mix(in srgb,var(--ather-primary) 68%,var(--ather-depth));
+  clip-path:polygon(79% 0,100% 0,100% 100%,61% 100%);
+  border-radius:0; pointer-events:none;
+}
+.ather-commerce .ather-account strong {
+  font-size:20px; font-weight:600; line-height:1.3;
+}
+.ather-commerce .ather-account small {
+  font-size:16px; font-weight:500; line-height:1.4; margin-top:4px;
+}
+.ather-commerce .ather-account-guest { white-space:normal; overflow-wrap:anywhere; }
+.ather-commerce .ather-account-player,.ather-commerce .ather-account-avatar {
+  width:52px; height:52px; flex:0 0 52px; border-radius:7px;
+}
+.ather-commerce .ather-account > svg { width:14px; height:14px; flex:none; }
+.ather-featured-section > h2 { font-size:19px; line-height:1.4; font-weight:600; letter-spacing:0; }
+.ather-featured-grid {
+  grid-template-columns:repeat(auto-fill,minmax(max(min(100%,260px),calc((100% - 14px)/2)),1fr));
+  gap:14px;
+}
+.ather-commerce .ather-featured,
+.ather-commerce .ather-featured:hover,
+.ather-commerce .ather-featured:active {
+  background:var(--ather-card); border:3px solid var(--ather-primary);
+  border-radius:8px; min-height:100px; padding:14px; gap:14px;
+  box-shadow:none; transform:none; transition:none;
+}
+.ather-commerce .ather-featured-art {
+  width:64px; height:64px; flex:0 0 64px; display:grid; place-items:center;
+}
+.ather-commerce .ather-featured-art img { width:64px; height:64px; object-fit:contain; }
+.ather-commerce .ather-featured-art > svg { width:36px; height:36px; color:var(--ather-muted); }
+.ather-commerce .ather-featured-art img + svg { display:none; }
+.ather-commerce .ather-featured strong { font-size:19px; font-weight:600; line-height:1.3; letter-spacing:0; }
+.ather-commerce .ather-featured small { font-size:17px; font-weight:600; line-height:1.3; margin-top:5px; overflow-wrap:anywhere; }
+.ather-commerce .ather-featured > svg { width:14px; height:14px; flex:none; color:var(--ather-muted); }
+.ather-commerce .ather-account:focus-visible,
+.ather-commerce .ather-featured:focus-visible,
+.ather-commerce .ather-category-button:focus-visible,
+.ather-commerce .ather-category-mobile:focus-visible {
+  outline:2px solid var(--ather-heading); outline-offset:3px;
+}
+@media(max-width:360px) {
+  .ather-commerce .ather-account,.ather-commerce .ather-account:hover:not(:disabled),.ather-commerce .ather-account:active { padding:14px; gap:10px; }
+  .ather-commerce .ather-featured,.ather-commerce .ather-featured:hover,.ather-commerce .ather-featured:active { padding:12px; gap:10px; }
+}
+
+
+/* Package details: both actions are full-width, visible filled buttons. */
+.ather-product-modal .ather-button.ather-modal-purchase,
+.ather-product-modal .ather-button.ather-modal-gift {
+  width: 100%;
+  min-height: 48px;
+  height: 48px;
+  padding: 8px 12px;
+  gap: 10px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  box-shadow: none;
+  transition: none;
+}
+.ather-product-modal .ather-modal-purchase,
+.ather-product-modal .ather-modal-purchase:hover:not(:disabled),
+.ather-product-modal .ather-modal-purchase:active:not(:disabled) {
+  background: var(--ather-primary);
+  color: var(--ather-account-ink,var(--ather-bg));
+  transform: none;
+}
+.ather-product-modal .ather-modal-gift,
+.ather-product-modal .ather-modal-gift:hover:not(:disabled),
+.ather-product-modal .ather-modal-gift:active:not(:disabled) {
+  background: var(--ather-surface);
+  color: var(--ather-heading);
+  transform: none;
+}
+.ather-product-modal .ather-modal-purchase svg,
+.ather-product-modal .ather-modal-gift svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.ather-product-modal .ather-modal-purchase:focus-visible,
+.ather-product-modal .ather-modal-gift:focus-visible {
+  outline: 2px solid var(--ather-heading);
+  outline-offset: 3px;
+}
+
+/* Passive loading is represented by content-shaped placeholders, not spinners. */
+.ather-skeleton { display:block;background:var(--ather-border);border-radius:5px;animation:ather-skeleton 1.6s ease-in-out infinite; }
+.ather-account-skeleton { display:grid;gap:9px; }
+.ather-account[aria-busy="true"] .ather-skeleton { background:color-mix(in srgb,var(--ather-account-ink,var(--ather-bg)) 17%,var(--ather-primary)); }
+.ather-account-skeleton .ather-skeleton { width:80%;height:18px; }
+.ather-account-skeleton .ather-skeleton:last-child { width:62%;height:13px; }
+.ather-featured-skeleton { display:flex;align-items:center;gap:14px;min-height:100px;padding:16px;background:var(--ather-card);border-radius:8px; }
+.ather-featured-skeleton>span:first-child { width:64px;height:64px;flex:none; }
+.ather-featured-skeleton>span:last-child { flex:1;display:grid;gap:10px; }
+.ather-featured-skeleton i:first-child { height:18px;width:76%; }
+.ather-featured-skeleton i:last-child { height:14px;width:45%; }
+.ather-cart-skeleton { display:grid;gap:12px;padding:16px; }
+@keyframes ather-skeleton { 50% { opacity:.52; } }
+@media(prefers-reduced-motion:reduce) { .ather-skeleton { animation:none; } }
+
+/* Image-free mastheads use the exact configured page palette. */
+.ather-masthead:not(.has-background) { background: var(--ather-bg); }
+.ather-masthead:not(.has-background)::before,
+.ather-masthead:not(.has-background)::after { display: none; }
+.ather-masthead:not(.has-background) .ather-hero-action,
+.ather-masthead:not(.has-background) .ather-hero-action strong,
+.ather-masthead:not(.has-background) .ather-hero-brand { color: var(--ather-heading); }
+.ather-masthead:not(.has-background) .ather-hero-action small { color: var(--ather-text); }

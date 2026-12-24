@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "websiteEnabled": false,
+  "title": "Welcome to the official store",
+  "description": "",
+  "endsAt": "",
+  "button": {
+    "enabled": false,
+    "text": "Explore packages",
+    "href": "/store"
+  }
+}

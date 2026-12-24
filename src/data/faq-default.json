@@ -1,0 +1,48 @@
+{
+  "title": "Frequently Asked Questions",
+  "description": "Find answers to common questions about our store and community.",
+  "groups": [
+    {
+      "title": "Store & purchases",
+      "questions": [
+        {
+          "question": "How do I purchase a package?",
+          "answer": "Choose a package in the store, enter your Minecraft username if requested, add the package to your cart and complete the Tebex checkout."
+        },
+        {
+          "question": "When will my package be delivered?",
+          "answer": "Delivery depends on the package and the server configuration. Check the package description for details. If you experience a delivery issue, contact the server team with your transaction reference."
+        },
+        {
+          "question": "Which payment methods are supported?",
+          "answer": "The available payment methods are shown at Tebex checkout and may vary depending on your location."
+        },
+        {
+          "question": "Where can I get payment or refund support?",
+          "answer": "For payment or refund questions, contact Tebex customer support at tebex.io/support-customer with your transaction reference. For in-game delivery questions, contact the server team."
+        }
+      ]
+    },
+    {
+      "title": "Server & community",
+      "questions": [
+        {
+          "question": "How do I join the server?",
+          "answer": "Use the server IP displayed in the website hero and connect from a supported Minecraft edition."
+        },
+        {
+          "question": "Can I buy a package for another player?",
+          "answer": "If gifting is enabled for a package, use the gift button and enter the recipient’s correct Minecraft username."
+        },
+        {
+          "question": "Where can I read the server rules?",
+          "answer": "Visit the Rules page to learn the community guidelines before playing."
+        },
+        {
+          "question": "How do I contact the server team?",
+          "answer": "Use the server’s official community links or contact details provided by the server owner."
+        }
+      ]
+    }
+  ]
+}

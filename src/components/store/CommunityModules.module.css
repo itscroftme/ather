@@ -1,0 +1,197 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  margin-top: 40px;
+  align-items: stretch;
+}
+.grid:empty { display: none; }
+.grid > * { grid-column: 1 / -1; min-width: 0; }
+@media (min-width: 900px) {
+  .grid:has(> .recent):has(> .top) {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  }
+  .grid:has(> .recent):has(> .top) > .recent { grid-column: 1; }
+  .grid:has(> .recent):has(> .top) > .top { grid-column: 2; }
+}
+
+.goal {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.6vw, 22px);
+  padding: clamp(16px, 1.7vw, 24px);
+  background: var(--ather-primary);
+  color: #fff;
+  border: var(--ather-card-border-width, 2px) solid var(--ather-primary);
+  border-radius: var(--ather-card-radius, 18px);
+  box-shadow: 0 var(--ather-card-depth, 4px) 0 var(--ather-depth);
+}
+.goalIcon { flex: 0 0 auto; width: clamp(32px, 4vw, 52px); height: auto; opacity: .95; }
+.goalContent { flex: 1; min-width: 0; display: grid; gap: 10px; }
+.goalHeader { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+.goalCopy { min-width: 0; }
+.goalTitle { color: #fff; font-size: clamp(15px, 1.35vw, 20px); line-height: 1.4; overflow-wrap: anywhere; }
+.goalAmount { margin-top: 3px; color: #fff; font-size: 13px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.goalPercent { flex-shrink: 0; font-family: var(--font-montserrat), system-ui, sans-serif; font-size: clamp(24px, 3vw, 36px); font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.goalTrack { height: 16px; background: var(--ather-depth); border-radius: 7px; overflow: hidden; }
+.goalFill { height: 100%; background: #fff; border-radius: 6px; }
+
+.recent, .top {
+  min-width: 0;
+  padding: clamp(16px, 1.5vw, 22px);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  container-type: inline-size;
+}
+.moduleTitle { display: flex; align-items: center; gap: 8px; font-size: 16px; line-height: 1.4; }
+.players { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 8px; align-content: center; flex: 1; }
+.player { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.playerAvatar { width: 48px; height: 48px; max-width: 100%; object-fit: contain; }
+.playerName { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 600; line-height: 1.4; }
+@container (min-width: 500px) {
+  .players { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+@container (min-width: 680px) {
+  .playerAvatar { width: 54px; height: 54px; }
+}
+@container (max-width: 210px) {
+  .players { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.topProfile { display: flex; flex: 1; align-items: center; gap: 14px; min-width: 0; }
+.topAvatar { width: 64px; height: 64px; flex-shrink: 0; object-fit: contain; }
+.topIdentity { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; min-width: 0; }
+.topName { font-family: var(--font-montserrat), system-ui, sans-serif; font-size: clamp(17px, 1.5vw, 22px); font-weight: 800; line-height: 1.3; color: var(--ather-heading); overflow-wrap: anywhere; max-width: 100%; }
+.supporterTag {
+  display: inline-block;
+  max-width: 100%;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: var(--ather-primary);
+  color: #fff;
+  box-shadow: 0 3px 0 var(--ather-depth);
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.3;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+@container (max-width: 210px) {
+  .topProfile { flex-wrap: wrap; }
+}
+@media (max-width: 479px) {
+  .grid { gap: 16px; margin-top: 28px; }
+  .goal { gap: 10px; }
+  .goalIcon { width: 28px; }
+  .goalHeader { gap: 8px; }
+  .goalAmount { font-size: 12px; }
+  .goalTrack { height: 13px; }
+  .playerAvatar { width: 42px; height: 42px; }
+}
+.goal { background:var(--ather-card); color:var(--ather-heading); border:1px solid var(--ather-border); box-shadow:none; border-radius:6px; padding:15px; }
+.goalTitle,.goalAmount { color:var(--ather-heading); }
+.goalPercent,.goalIcon { color:var(--ather-primary); }
+.goalTrack { background:var(--ather-bg); height:10px; }
+.goalFill { background:var(--ather-primary); }
+.supporterTag { color:var(--ather-bg); box-shadow:none; }
+.top,.recent { padding:16px; gap:13px; }
+.moduleTitle { font-size:14px; color:var(--ather-heading); }
+.topAvatar { width:48px; height:48px; }
+.topName { font-size:16px; }
+.supporterTag { background:var(--ather-card); color:var(--ather-primary); border:1px solid var(--ather-border); padding:4px 7px; text-transform:none; }
+.players { grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px 6px; }
+.playerAvatar { width:38px; height:38px; }
+.playerName { font-size:10px; }
+@container (max-width:160px) { .players { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+
+.moduleTitle, .goalTitle { color: var(--ather-primary); font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+.goalPercent { font-size: clamp(22px, 2.6vw, 30px); font-weight: 600; }
+.goalAmount, .topName, .supporterTag { font-weight: 600; }
+.playerName { font-weight: 500; }
+
+.goal { background:var(--ather-surface); border:0; box-shadow:none; padding:22px 24px; }
+.goalIcon { width:36px; }
+.goalTitle, .moduleTitle { font-size:16px; letter-spacing:.5px; }
+.goalAmount { font-size:14px; font-weight:500; }
+.goalPercent { font-size:24px; }
+.goalTrack { height:10px; }
+.top,.recent { padding:18px; gap:14px; }
+.topName { font-size:17px; font-weight:600; }
+.playerName { font-size:12px; }
+@media (max-width:767px) { .goal { padding:18px; } .goalIcon { width:27px; } .goalPercent { font-size:22px; } }
+
+.top,.recent { padding:22px; gap:18px; }
+.moduleTitle { font-size:17px; letter-spacing:.35px; line-height:1.4; gap:9px; }
+.topProfile { gap:15px; }
+.topAvatar { width:78px; height:84px; border-radius:0; object-position:center bottom; }
+.topName { font-size:19px; line-height:1.4; }
+.players { grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px 10px; }
+.player { gap:8px; }
+.playerAvatar { width:48px; height:48px; border-radius:5px; }
+.playerName { font-size:13px; line-height:1.4; }
+.goal { padding:24px 26px; gap:18px; }
+.goalTitle { font-size:17px; }
+.goalAmount { font-size:15px; margin-top:5px; }
+.goalPercent { font-size:24px; }
+.goalContent { gap:12px; }
+@container (max-width:235px) { .players { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@container (max-width:165px) { .players { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@container (min-width:500px) { .players { grid-template-columns:repeat(8,minmax(0,1fr)); } }
+@media(max-width:767px) { .top,.recent { padding:18px; } .goal { padding:18px; gap:12px; } .goalPercent { font-size:21px; } .goalAmount { font-size:13px; } }
+
+/* Compact avatar-only recent payments, with contextual details on demand. */
+.recent { overflow: visible; padding: 20px; gap: 16px; }
+.moduleTitle { font-size: 16px; letter-spacing: .25px; line-height: 1.4; font-weight: 650; }
+.moduleTitle > svg { font-size: 16px; }
+.players { grid-template-columns: repeat(6,minmax(0,1fr)); gap: 8px; align-content: start; }
+.player { position: relative; display: grid; place-items: center; width: 100%; min-width: 0; outline-offset: 3px; border-radius: 5px; cursor: default; }
+.player:focus-visible { outline: 2px solid var(--ather-primary); }
+.playerAvatar { display: block; width: 100%; max-width: 40px; height: auto; aspect-ratio: 1; object-fit: contain; }
+.playerAvatar:global(.ather-avatar) { border-radius: 5px !important; }
+.paymentTooltip {
+  position: absolute;
+  z-index: 50;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+  display: grid;
+  gap: 3px;
+  width: 152px;
+  max-width: 92cqi;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: var(--ather-card);
+  border: 0;
+  box-shadow: 0 5px 16px #0007;
+  color: var(--ather-text);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.paymentTooltip strong { color: var(--ather-primary); font-size: 13px; font-weight: 650; }
+.player:hover .paymentTooltip, .player:focus .paymentTooltip { visibility: visible; opacity: 1; }
+.player:nth-child(6n+1) .paymentTooltip { left: 0; transform: none; }
+.player:nth-child(6n) .paymentTooltip { left: auto; right: 0; transform: none; }
+@container (max-width: 218px) {
+  .players { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 7px; }
+  .player:nth-child(n) .paymentTooltip { left: 50%; right: auto; transform: translateX(-50%); }
+  .player:nth-child(5n+1) .paymentTooltip { left: 0; transform: none; }
+  .player:nth-child(5n) .paymentTooltip { left: auto; right: 0; transform: none; }
+}
+@container (max-width: 165px) {
+  .players { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .player:nth-child(n) .paymentTooltip { left: 50%; right: auto; transform: translateX(-50%); max-width: min(140px, 92cqi); }
+  .player:nth-child(4n+1) .paymentTooltip { left: 0; transform: none; }
+  .player:nth-child(4n) .paymentTooltip { left: auto; right: 0; transform: none; }
+}
+
+/* Consistent sidebar heading typography and icon dimensions. */
+.moduleTitle { font-size:16px; line-height:1.4; letter-spacing:0; font-weight:600; }
+.moduleTitle > svg { width:18px; height:18px; flex:0 0 18px; }

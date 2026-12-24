@@ -1,0 +1,43 @@
+{
+  "name": "ather",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-addons.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "addons:sync": "node scripts/sync-addons.mjs",
+    "predev": "npm run addons:sync",
+    "prebuild": "npm run addons:sync",
+    "test:addons": "node scripts/test-addons.mjs",
+    "test:release-addons": "node scripts/test-release-addons.mjs",
+    "test:website": "node scripts/test-website.mjs",
+    "test:cms": "node scripts/test-cms.mjs",
+    "test:store-availability": "node scripts/test-store-availability.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.1",
+    "clsx": "^2.1.1",
+    "next": "^16.3.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-icons": "^5.7.0",
+    "tailwind-merge": "^3.6.0",
+    "tebex_headless": "^1.16.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "workspaces": [
+    "addons/*"
+  ]
+}
